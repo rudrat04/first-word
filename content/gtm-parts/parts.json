@@ -1,0 +1,717 @@
+[
+  {
+    "slug": "revenue-systems",
+    "n": 1,
+    "name": "Revenue Systems",
+    "tint": "peach",
+    "title": "Revenue Systems: ICP, Messaging, Pipeline and CRM Design | Rudra Trivedi",
+    "description": "Part 1 of GTM Systems: positioning, ICP and messaging, pipeline stages with owners and rules, CRM setup and lead routing.",
+    "h1": "Right buyer. Right words. No lost leads.",
+    "sub": "Revenue Systems is the design layer of your go to market: the ICP, the message, the pipeline and the CRM. Every other part is built on it.",
+    "hero_mock": {
+      "title": "Pipeline",
+      "rows": [
+        [
+          "<b>New lead:</b> Kestrel Robotics",
+          "Routed to Asha",
+          "yellow"
+        ],
+        [
+          "<b>Stage:</b> Qualified",
+          "Owner set",
+          ""
+        ],
+        [
+          "<b>Next step:</b> demo Thu",
+          "Reminder on",
+          "sky"
+        ]
+      ]
+    },
+    "question": "What is a revenue system?",
+    "answer": "A revenue system is the written design of how you win customers: who your ideal customer is, what you say to them, the stages a deal moves through, who owns each stage, and the CRM rules that keep it all honest. Without it, outbound, signals and automation have nothing solid to stand on.",
+    "get": [
+      [
+        "Positioning and messaging",
+        "Who you're for, why buyers should pick you, and how to say it in their words."
+      ],
+      [
+        "ICP and disqualifiers",
+        "The companies and people most likely to buy, and the ones to stop chasing."
+      ],
+      [
+        "Pipeline stages",
+        "Clear stages with an owner and an exit rule for each, so nothing sits in limbo."
+      ],
+      [
+        "CRM setup or clean-up",
+        "HubSpot or your CRM, with the fields, views and stages your team will actually use."
+      ],
+      [
+        "Lead routing and follow-up rules",
+        "Every new lead reaches the right person fast, with follow-up timings set."
+      ],
+      [
+        "The GTM audit",
+        "The entry point: a leak map and a 90-day plan, before anything is built."
+      ]
+    ],
+    "steps": [
+      [
+        "Weeks 1 to 2",
+        "Audit",
+        "Interviews, CRM and deal data, and your current messaging, reviewed end to end."
+      ],
+      [
+        "Week 2",
+        "Design",
+        "ICP, messaging and pipeline stages written down and agreed with you."
+      ],
+      [
+        "Weeks 3 to 4",
+        "Build",
+        "CRM stages, fields, routing and follow-up rules set up on your tools."
+      ],
+      [
+        "Week 4",
+        "Handover",
+        "Docs and a walkthrough, so your team knows how the system works."
+      ]
+    ],
+    "example": {
+      "title": "Pipeline stages",
+      "rows": [
+        [
+          "<b>New</b> · routed by region",
+          "Owner set",
+          ""
+        ],
+        [
+          "<b>Qualified</b> · fits ICP, has a need",
+          "Next step",
+          "yellow"
+        ],
+        [
+          "<b>Demo booked</b> · brief attached",
+          "Reminder",
+          "sky"
+        ],
+        [
+          "<b>Proposal</b> · follow-up in 2 days",
+          "Due Thu",
+          ""
+        ],
+        [
+          "<b>Won or lost</b> · reason logged",
+          "Required",
+          "hot"
+        ]
+      ],
+      "notes": [
+        [
+          "Every stage has an exit rule",
+          "A deal only moves when something real happened, so the pipeline reflects reality."
+        ],
+        [
+          "Every deal has an owner",
+          "No shared inboxes, no lead that everyone thought someone else had."
+        ],
+        [
+          "Lost reasons are required",
+          "Evals reads them later to find out what to fix."
+        ]
+      ]
+    },
+    "tools": [
+      "HubSpot",
+      "Google Sheets",
+      "Airtable",
+      "Notion",
+      "Slack",
+      "Claude"
+    ],
+    "proof": [
+      {
+        "tag": "mple.ai",
+        "title": "Positioning and ICP rebuilt",
+        "text": "The ICP and messaging rebuild that turned a stalled outbound motion into 100+ qualified demos in 3 months.",
+        "href": "/case-study-mpleai"
+      }
+    ],
+    "needs": [
+      "About an hour with the founder or sales lead for interviews",
+      "Access to your CRM and recent deal data",
+      "A handful of recent won and lost deals to learn from",
+      "One person who can sign off on the messaging"
+    ],
+    "from": {
+      "label": "Part 4 · Evals",
+      "href": "/gtm-systems/evals",
+      "text": "Sends back what to change in the ICP and messaging. Booked meetings from Part 3 land in your stages."
+    },
+    "to": {
+      "label": "Part 2 · Market & Signals",
+      "href": "/gtm-systems/signals",
+      "text": "Gets your ICP and disqualifiers, which decide which accounts are worth watching."
+    },
+    "price": {
+      "text": "Revenue Systems on its own is quoted after the audit, based on your segments and CRM."
+    },
+    "faq": [
+      [
+        "Can I start with Revenue Systems if I already have a CRM?",
+        "Yes. Most clients already have HubSpot or another CRM. I audit what is there, keep what works, and clean up the stages, fields and owners instead of starting again."
+      ],
+      [
+        "What is the difference between the GTM audit and the Revenue Systems build?",
+        "The audit finds what is leaking and gives you a prioritised plan. The build puts that plan in place: the messaging, the pipeline stages, the CRM setup and the routing. The audit fee comes off the build if you go ahead within 30 days."
+      ],
+      [
+        "What is an ICP, and why does it come first?",
+        "An ideal customer profile is a written description of the companies and people most likely to buy and stay. It comes first because every later part, from signals to outbound copy, uses it to decide who to contact and what to say."
+      ]
+    ]
+  },
+  {
+    "slug": "signals",
+    "n": 2,
+    "name": "Market & Signals",
+    "tint": "pink",
+    "title": "Market and Signals: Intent Signals and ICP Account Lists | Rudra Trivedi",
+    "description": "Part 2 of GTM Systems: ICP-mapped account and contact lists, verified work emails, buying signal tracking, fit and signal scoring, and alerts.",
+    "h1": "Reach buyers the week they're ready.",
+    "sub": "Market & Signals maps every account that fits your ICP, then watches for the moments they're most likely to buy, and tells you who to reach first and why.",
+    "hero_mock": {
+      "title": "Today's accounts",
+      "rows": [
+        [
+          "<b>1.</b> Kestrel Robotics · hiring 4 SDRs",
+          "Hot",
+          "hot"
+        ],
+        [
+          "<b>2.</b> Greenline Energy · new VP Sales",
+          "Warm",
+          ""
+        ],
+        [
+          "<b>3.</b> Brightmesh · new Dubai office",
+          "Watching",
+          "lilac"
+        ]
+      ]
+    },
+    "question": "What is signal-based selling?",
+    "answer": "Signal-based selling means contacting an account when something public makes it likely to need you now, such as a new sales leader, a hiring push, a funding round or a competitor change. Accounts are scored on fit and on signal separately, so your team spends its time on companies that both match your ICP and have a reason to talk.",
+    "get": [
+      [
+        "Account universe",
+        "Every company that fits your ICP, in one list, refreshed on a schedule."
+      ],
+      [
+        "Contacts with verified emails",
+        "The right people at each account, with each work email checked before use."
+      ],
+      [
+        "Signal tracking",
+        "New leaders, hiring, funding, expansion and competitor changes, watched automatically."
+      ],
+      [
+        "Fit and signal scoring",
+        "Two scores, not one, and a clear tier: Hot, Warm or Watching."
+      ],
+      [
+        "Alerts",
+        "Slack or email when an account heats up, with the reason and the source."
+      ]
+    ],
+    "steps": [
+      [
+        "Week 1",
+        "Map",
+        "Turn the ICP into filters and build the first account and contact lists."
+      ],
+      [
+        "Week 1 to 2",
+        "Pick signals",
+        "Choose the few signals that matter for your buyers, and where to watch them."
+      ],
+      [
+        "Week 2",
+        "Score",
+        "Set fit and signal scores and the Hot, Warm, Watching tiers."
+      ],
+      [
+        "Weeks 2 to 3",
+        "Alert",
+        "The first ranked list goes live, with alerts to your team or to Part 3."
+      ]
+    ],
+    "example": {
+      "title": "Ranked accounts · this week",
+      "rows": [
+        [
+          "<b>Kestrel Robotics</b> · hiring 4 SDRs · fit 92",
+          "Hot",
+          "hot"
+        ],
+        [
+          "<b>Greenline Energy</b> · new VP Sales · fit 81",
+          "Warm",
+          ""
+        ],
+        [
+          "<b>Ferrow Manufacturing</b> · second plant · fit 77",
+          "Warm",
+          ""
+        ],
+        [
+          "<b>Brightmesh</b> · competitor cut prices · fit 64",
+          "Watching",
+          "lilac"
+        ],
+        [
+          "<b>Northpeak Logistics</b> · no signal · fit 88",
+          "Watching",
+          "lilac"
+        ]
+      ],
+      "notes": [
+        [
+          "Fit and signal are scored apart",
+          "A great-fit account with no signal waits. A loud signal from a poor fit is ignored."
+        ],
+        [
+          "Every row has a source",
+          "Each signal links to where it was found, so your team can check it in seconds."
+        ],
+        [
+          "Tiers decide the order",
+          "Hot accounts go to outbound first; Watching accounts stay on the radar."
+        ]
+      ]
+    },
+    "tools": [
+      "Clay",
+      "Apollo",
+      "Lusha",
+      "Firecrawl",
+      "LinkedIn Sales Navigator",
+      "Apify",
+      "Supabase",
+      "Claude Code"
+    ],
+    "proof": [
+      {
+        "tag": "Tell",
+        "title": "Who needs you today, and why",
+        "text": "My signal engine: public signals checked against their source, scored with half-lives, and a daily digest with a drafted first email.",
+        "href": "/case-study-tell"
+      },
+      {
+        "tag": "f1rstword",
+        "title": "Fit and signal, not one score",
+        "text": "My account copilot that watches buying signals, labels accounts Hot, Warm or Watching, and scores inbound leads in about 10 seconds.",
+        "href": "/f1rstword"
+      },
+      {
+        "tag": "Air Waterfall",
+        "title": "Verified work emails",
+        "text": "Finds the people at a company, then a work email with its confidence, evidence and cost.",
+        "href": "/case-study-air-waterfall"
+      },
+      {
+        "tag": "Outflank",
+        "title": "Competitor changes",
+        "text": "An open source agent that watches competitors' public pages and reports real changes.",
+        "href": "/case-study-outflank"
+      }
+    ],
+    "needs": [
+      "Your ICP, from Part 1 or your own",
+      "Your current customers and open deals, so they're left out",
+      "A budget for data tools, paid directly to the vendors",
+      "Who should get the alerts, and where"
+    ],
+    "from": {
+      "label": "Part 1 · Revenue Systems",
+      "href": "/gtm-systems/revenue-systems",
+      "text": "Hands over the ICP and disqualifiers that decide which accounts are worth watching."
+    },
+    "to": {
+      "label": "Part 3 · Automated Outbound",
+      "href": "/gtm-systems/outbound",
+      "text": "Gets a ranked list with a reason to reach out for every account. The reason becomes the first line."
+    },
+    "price": {
+      "text": "Market & Signals on its own is quoted after the audit, based on your market size and signals."
+    },
+    "faq": [
+      [
+        "Where do the contact details come from?",
+        "From data providers such as Apollo, Lusha and Clay, plus public company pages read with Firecrawl. Every work email is verified before it is used, and the confidence is kept on the record."
+      ],
+      [
+        "Can I use the signal list without your outbound?",
+        "Yes. The ranked list and alerts can go to your own sales team in Slack, email or the CRM, and they work the accounts themselves."
+      ]
+    ]
+  },
+  {
+    "slug": "outbound",
+    "n": 3,
+    "name": "Automated Outbound",
+    "tint": "lilac",
+    "title": "Automated Outbound: Signal-Based Email and LinkedIn | Rudra Trivedi",
+    "description": "Part 3 of GTM Systems: sending setup and warm-up, email and LinkedIn sequences with signal-based first lines, an AI brief on every reply, and CRM logging.",
+    "h1": "Outbound that books meetings, not unsubscribes.",
+    "sub": "Automated Outbound turns your ranked accounts into email and LinkedIn sequences, opens each one with the account's real signal, and hands every reply to your team with a brief.",
+    "hero_mock": {
+      "title": "Sequence · Kestrel Robotics",
+      "rows": [
+        [
+          "<b>Day 1</b> Email: \"Saw you're hiring 4 SDRs…\"",
+          "Sent",
+          "yellow"
+        ],
+        [
+          "<b>Day 3</b> LinkedIn invite",
+          "Accepted",
+          ""
+        ],
+        [
+          "<b>Day 6</b> Reply: \"Send details\"",
+          "Brief ready",
+          "hot"
+        ]
+      ]
+    },
+    "question": "What is automated outbound, done well?",
+    "answer": "Automated outbound is email and LinkedIn outreach that runs on a schedule without someone sending each message by hand. Done well, it only contacts accounts that fit, opens with a real reason to talk, protects your main domain, and passes every reply to a person quickly, with the research already done.",
+    "get": [
+      [
+        "Sending setup",
+        "Separate sending domains and inboxes, authenticated and warmed up before the first send."
+      ],
+      [
+        "Email and LinkedIn sequences",
+        "Multi-step sequences for each segment, on the tools that fit your volume."
+      ],
+      [
+        "Signal-based first lines",
+        "Every message opens with that account's signal, not a mail merge."
+      ],
+      [
+        "AI reply brief",
+        "Each reply comes with who the person is, what they meant and a suggested answer."
+      ],
+      [
+        "CRM logging",
+        "Positive replies and booked meetings land in your CRM, in the right stage."
+      ]
+    ],
+    "steps": [
+      [
+        "Week 1",
+        "Set up",
+        "Sending domains, inboxes and authentication. Warm-up starts straight away."
+      ],
+      [
+        "Weeks 1 to 3",
+        "Write",
+        "Sequences per segment while inboxes warm up, checked with you."
+      ],
+      [
+        "Weeks 3 to 4",
+        "Launch",
+        "First campaign live to Hot accounts, with replies watched daily."
+      ],
+      [
+        "From launch",
+        "Hand off",
+        "Briefs on every reply, meetings logged, outcomes passed to Evals."
+      ]
+    ],
+    "example": {
+      "title": "One account, start to meeting",
+      "rows": [
+        [
+          "<b>Day 1</b> · Email: \"Saw Kestrel is hiring four SDRs…\"",
+          "Sent",
+          "yellow"
+        ],
+        [
+          "<b>Day 3</b> · LinkedIn invite with a note",
+          "Accepted",
+          ""
+        ],
+        [
+          "<b>Day 5</b> · Email follow-up, new angle",
+          "Sent",
+          "yellow"
+        ],
+        [
+          "<b>Day 6</b> · Reply: \"Send me details\"",
+          "Positive",
+          "hot"
+        ],
+        [
+          "<b>Brief to your rep</b> · who, why, what to say",
+          "Ready",
+          "sky"
+        ],
+        [
+          "<b>Meeting</b> · logged in HubSpot",
+          "Booked",
+          ""
+        ]
+      ],
+      "notes": [
+        [
+          "The signal opens the message",
+          "The first line is about something true and recent at that company."
+        ],
+        [
+          "Two channels, one sequence",
+          "Email and LinkedIn are planned together, so nobody gets the same message twice."
+        ],
+        [
+          "The reply goes to a person",
+          "Your rep answers with the brief in hand, usually within minutes."
+        ]
+      ]
+    },
+    "tools": [
+      "Instantly",
+      "Smartlead",
+      "HeyReach",
+      "Konnector.ai",
+      "Apollo",
+      "Clay",
+      "Google Workspace",
+      "HubSpot"
+    ],
+    "proof": [
+      {
+        "tag": "mple.ai",
+        "title": "100+ qualified demos in 3 months",
+        "text": "LinkedIn outbound on a rebuilt ICP and messaging, at a 36.5% connection acceptance rate.",
+        "href": "/case-study-mpleai"
+      },
+      {
+        "tag": "AI Reply Brief",
+        "title": "A brief with every reply",
+        "text": "Emails the sales team a research brief the moment a LinkedIn reply lands, saving about 30 minutes per lead.",
+        "href": "/case-study-ai-reply-brief"
+      }
+    ],
+    "needs": [
+      "Approval of the messaging and first sequences",
+      "A budget for sending domains, inboxes and tools, paid to the vendors",
+      "Someone who can answer interested replies the same day",
+      "Access to your CRM"
+    ],
+    "from": {
+      "label": "Part 2 · Market & Signals",
+      "href": "/gtm-systems/signals",
+      "text": "Hands over a ranked list, a reason to reach out and verified contacts for every account."
+    },
+    "to": {
+      "label": "Part 4 · Evals",
+      "href": "/gtm-systems/evals",
+      "text": "Gets every outcome: sends, replies, reply sentiment and meetings. Meetings also land in Part 1's stages."
+    },
+    "price": {
+      "text": "Automated Outbound on its own is quoted after the audit, based on channels and volume."
+    },
+    "faq": [
+      [
+        "Will you send from my main domain?",
+        "No. Outbound runs from separate sending domains and inboxes that are warmed up first, so your main domain's reputation stays safe."
+      ],
+      [
+        "Email or LinkedIn?",
+        "Usually both. Email reaches more people at a lower cost, and LinkedIn tends to work better with senior buyers. At mple.ai, LinkedIn outbound reached a 36.5% connection acceptance rate. The mix is set by where your buyers actually respond."
+      ],
+      [
+        "Who replies to interested prospects?",
+        "Your team, with help. Each reply arrives with an AI research brief: who the person is, what the reply means and a suggested answer, so your team can respond within minutes."
+      ]
+    ]
+  },
+  {
+    "slug": "evals",
+    "n": 4,
+    "name": "Evals",
+    "tint": "sky",
+    "title": "GTM Evals: Weekly Outbound Reviews, A/B Tests and AI Evals | Rudra Trivedi",
+    "description": "Part 4 of GTM Systems: a monthly retainer for weekly reviews of replies and meetings, A/B tests on copy and segments, lead-scoring re-tunes and AI output evals.",
+    "h1": "Every week, a little sharper.",
+    "sub": "Evals reads every reply, meeting and lost deal, works out what's working, and changes the system. It's the part that keeps the other three sharp.",
+    "hero_mock": {
+      "title": "This week's review",
+      "rows": [
+        [
+          "Subject line B",
+          "Keep",
+          "hot"
+        ],
+        [
+          "Opener A",
+          "Cut",
+          "lilac"
+        ],
+        [
+          "Fit score: agencies",
+          "Raised",
+          ""
+        ],
+        [
+          "Reply briefs vs checklist",
+          "Pass",
+          "yellow"
+        ]
+      ]
+    },
+    "question": "What are evals in a GTM system?",
+    "answer": "Evals are regular, written checks on whether a GTM system is working. Each week the results are reviewed, tests are run on copy and segments, lead scoring is re-tuned from real outcomes, and the AI parts are checked against a standard. Then the system is changed, so next week starts from what was learned.",
+    "get": [
+      [
+        "Weekly review",
+        "Replies, positive replies, meetings and lost deals, read every week."
+      ],
+      [
+        "A/B tests",
+        "Copy, offers and segments tested in pairs; winners stay, losers go."
+      ],
+      [
+        "Scoring re-tunes",
+        "Fit and signal weights adjusted from who actually replies and books."
+      ],
+      [
+        "AI output evals",
+        "Research briefs and first lines scored against a checklist so quality doesn't drift."
+      ],
+      [
+        "A weekly note",
+        "A short written note on what changed and why, so you always know."
+      ]
+    ],
+    "steps": [
+      [
+        "Weeks 1 to 2",
+        "Track",
+        "Make sure every send, reply, meeting and outcome is recorded."
+      ],
+      [
+        "Week 2",
+        "First review",
+        "The first eval note, once there's enough live data to read."
+      ],
+      [
+        "Every week",
+        "Test and tune",
+        "Run tests, re-tune scores, check AI outputs, apply the changes."
+      ],
+      [
+        "Every month",
+        "Look back",
+        "A monthly summary of what moved, and what to try next."
+      ]
+    ],
+    "example": {
+      "title": "Weekly eval note · week 6",
+      "rows": [
+        [
+          "Subject line B beat A on replies",
+          "Keep B",
+          "hot"
+        ],
+        [
+          "Agency opener got no positive replies",
+          "Rewrite",
+          "lilac"
+        ],
+        [
+          "Manufacturing accounts booked more",
+          "Score up",
+          ""
+        ],
+        [
+          "Funding signal booked nothing this month",
+          "Score down",
+          "yellow"
+        ],
+        [
+          "2 of 20 briefs misread the reply",
+          "Fix prompt",
+          "sky"
+        ]
+      ],
+      "notes": [
+        [
+          "Every line ends in a decision",
+          "Keep, cut, rewrite or re-score. A review without a change is just a report."
+        ],
+        [
+          "Changes go back upstream",
+          "Messaging to Part 1, scoring and signals to Part 2, copy and cadence to Part 3."
+        ],
+        [
+          "AI gets checked too",
+          "A sample of briefs and first lines is scored each week against a written standard."
+        ]
+      ]
+    },
+    "tools": [
+      "HubSpot reports",
+      "Google Sheets",
+      "Looker Studio",
+      "Supabase",
+      "Claude",
+      "n8n",
+      "Slack"
+    ],
+    "proof": [
+      {
+        "tag": "mple.ai",
+        "title": "Weekly reply tracking",
+        "text": "Live campaigns run with weekly reply sentiment tracking, acceptance rate tuning and objection handling.",
+        "href": "/case-study-mpleai"
+      }
+    ],
+    "needs": [
+      "Access to your sending tool and CRM data",
+      "About 30 minutes a week for the review",
+      "Willingness to cut what isn't working",
+      "A monthly retainer, with no long lock-in"
+    ],
+    "from": {
+      "label": "Part 3 · Automated Outbound",
+      "href": "/gtm-systems/outbound",
+      "text": "Hands over every outcome: sends, replies, reply sentiment and meetings."
+    },
+    "to": {
+      "label": "Back to Part 1 · Revenue Systems",
+      "href": "/gtm-systems/revenue-systems",
+      "text": "Sends changes upstream: messaging and ICP to Part 1, scoring to Part 2, copy to Part 3. Then the loop runs again."
+    },
+    "price": {
+      "text": "Weekly reviews, tests and re-tuning. Priced by sending volume and segments, quoted after the audit."
+    },
+    "faq": [
+      [
+        "Why is Evals a monthly retainer?",
+        "Because the value is in doing it every week. Markets, lists and copy drift, so a system that is not reviewed slowly gets worse. The retainer covers the weekly review, the tests, the re-tuning and a short written note on what changed."
+      ],
+      [
+        "What are AI output evals?",
+        "Checks that the AI parts of the system, such as research briefs and first lines, still meet a written standard. A sample is scored each week against a checklist, and prompts are fixed when quality slips."
+      ],
+      [
+        "Can I get Evals on a system you did not build?",
+        "Yes, if the outcome data can be reached, usually in your CRM or sending tool. The first step is making sure replies, meetings and outcomes are tracked, so the reviews have data to work with."
+      ]
+    ]
+  }
+]

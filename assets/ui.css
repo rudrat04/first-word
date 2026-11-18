@@ -1,0 +1,61 @@
+/* Shared section, step and carousel components (ui.css?v=1).
+   Linked from pages that use bands, step cards or carousels. /assets is cached immutable:
+   bump ?v= on every page that links this file after any edit. */
+
+/* ---------- Bands: one section per idea, alternating cream ---------- */
+.band{position:relative;overflow:hidden;overflow:clip;padding:clamp(3.25rem,6vw,5rem) 1.5rem;background:var(--cream);border-top:1.5px dashed var(--line)}
+.band.alt{background:var(--cream-2)}
+.band.alt .sub-card,.band.alt .deliverable-card,.band.alt .get-item,.band.alt .pl-card,.band.alt .fit-card,.band.alt .fit-box,.band.alt .pb-body,.band.alt .needs-card,.band.alt .ind-card,.band.alt .price-card:not(.featured){background:#FFFDF9}
+.band-head{max-width:720px;margin-bottom:clamp(1.75rem,3.2vw,2.5rem)}
+.bh-kicker{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--coral-dark);margin-bottom:.55rem}
+.band-head h2{font-family:"Fraunces",serif;font-weight:800;font-size:clamp(1.85rem,3.6vw,2.6rem);line-height:1.12;letter-spacing:-.01em;color:var(--ink)}
+.band-head p{margin-top:.7rem;font-size:1.05rem;line-height:1.6;color:var(--ink-soft);max-width:60ch}
+.mini-head{font-family:"Fraunces",serif;font-weight:800;font-size:1.3rem;margin:2.5rem 0 1rem}
+
+/* ---------- Step cards ---------- */
+.process-steps.steps{display:grid;grid-template-columns:repeat(var(--n,4),minmax(0,1fr));gap:1.6rem;position:relative}
+.process-steps.steps::before{display:none}
+.steps .process-step{background:#FFFDF9;border:2px solid var(--ink);border-radius:20px;box-shadow:4px 4px 0 var(--ink);padding:1.1rem 1.15rem 1.3rem;position:relative}
+.steps .process-step+.process-step::before{content:"→";position:absolute;left:-1.35rem;top:1.45rem;font-weight:700;font-size:1.15rem;color:var(--ink)}
+.step-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5rem;margin-bottom:.9rem}
+.steps .step-num{display:flex;align-items:center;justify-content:center;width:44px;height:44px;margin:0;border-radius:50%;border:2px solid var(--ink);box-shadow:2px 2px 0 var(--ink);font-family:"Fraunces",serif;font-weight:800;font-size:1.02rem;color:var(--ink);flex-shrink:0;background:#FFD5A0}
+.steps .process-step:nth-child(4n+2) .step-num{background:#E7A7BE}
+.steps .process-step:nth-child(4n+3) .step-num{background:#C6A3D6}
+.steps .process-step:nth-child(4n+4) .step-num{background:#8FA9DA}
+.steps .process-step:nth-child(5) .step-num{background:#FFF1B8}
+.steps .step-when{display:inline-block;margin:0;font-size:.66rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--coral-dark);background:#FFFDF9;border:1.5px solid var(--ink);border-radius:999px;padding:.15rem .55rem;white-space:nowrap}
+.steps .process-step h3{font-family:"Fraunces",serif;font-weight:800;font-size:1.2rem;line-height:1.2;margin-bottom:.4rem;color:var(--ink)}
+.steps .process-step p{font-size:.9rem;line-height:1.5;color:var(--ink-soft)}
+@media (max-width:1000px){.process-steps.steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.1rem}.steps .process-step+.process-step::before{display:none}}
+@media (max-width:560px){.process-steps.steps{grid-template-columns:1fr;gap:1.6rem}.steps .process-step+.process-step::before{display:block;content:"↓";left:50%;top:-1.5rem;transform:translateX(-50%)}}
+
+/* ---------- Carousels ----------
+   .carousel  = always a horizontal track (home "My work").
+   .snap-row  = a grid on desktop that becomes a track under 760px.
+   ui.js adds the arrows and dots, and hides them when nothing overflows. */
+.swipe-hint{display:none!important}
+.carousel{display:flex;gap:1.25rem;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:.3rem .4rem 1.1rem;margin:0 -.4rem;-webkit-overflow-scrolling:touch}
+.carousel::-webkit-scrollbar{display:none}
+.carousel>*{flex:0 0 calc((100% - 2.5rem)/3);scroll-snap-align:start;min-width:0}
+@media (max-width:900px){.carousel>*{flex-basis:calc((100% - 1.25rem)/2)}}
+@media (max-width:640px){.carousel>*{flex-basis:86%}.carousel{gap:1rem}}
+@media (max-width:760px){
+  .snap-row{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:1rem;margin-left:-1.5rem;margin-right:-1.5rem;padding:.3rem 1.5rem 1.1rem;scroll-padding-left:1.5rem;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .snap-row::-webkit-scrollbar{display:none}
+  .snap-row>*{flex:0 0 84%;scroll-snap-align:start;min-width:0}
+  .connect-chain.snap-row li+li::before{display:none}
+}
+.cc{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-top:.4rem}
+.cc[hidden]{display:none}
+.cc-dots{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}
+.cc-dot{width:10px;height:10px;padding:0;border-radius:999px;border:1.5px solid var(--ink);background:#FFFDF9;cursor:pointer;transition:width .2s ease,background .2s ease}
+.cc-dot[aria-current="true"]{width:28px;background:var(--coral-dark)}
+.cc-count{font-size:.8rem;font-weight:700;color:var(--ink-soft);margin-left:.4rem}
+.cc-btns{display:flex;gap:.6rem}
+.cc-btn{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;border:2px solid var(--ink);background:#FFFDF9;color:var(--ink);box-shadow:3px 3px 0 var(--ink);cursor:pointer;transition:transform .15s ease,box-shadow .15s ease}
+.cc-btn:hover:not(:disabled){transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--ink)}
+.cc-btn:active:not(:disabled){transform:translate(1px,1px);box-shadow:1px 1px 0 var(--ink)}
+.cc-btn:disabled{opacity:.35;cursor:default;box-shadow:none}
+.cc-btn svg{width:18px;height:18px}
+.cc-btn:focus-visible,.cc-dot:focus-visible{outline:3px solid #FFF1B8;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){.cc-dot{transition:none}}

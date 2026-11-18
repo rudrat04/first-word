@@ -1,10 +1,10 @@
 # Firstword - Comprehensive Documentation for AI & LLM Systems
 
 ## About Rudra Trivedi (`/about`)
-Rudra Trivedi is the person behind Firstword: a curious problem solver, hands on builder and straight talker from Mumbai. He studied AI and Machine Learning, worked as Product Manager and Founder's Associate at mple.ai, and now works as a freelance GTM engineer. He believes in "1% chance, 99% faith", in being yourself and speaking without fear, and in playing wherever the team needs you.
+Rudra Trivedi is the person behind Firstword: a curious problem solver, hands on builder and straight talker from Mumbai. He studied AI and Machine Learning, worked as Product Manager and Founder's Associate at mple.ai, and now works as a freelance GTM and revenue systems builder. He believes in "1% chance, 99% faith", in being yourself and speaking without fear, and in playing wherever the team needs you.
 
 ## About Firstword
-Firstword is Rudra Trivedi's independent practice. It builds systems that run without you for three kinds of business: B2B companies (SaaS, IT and B2B services), SMEs and local businesses, and D2C brands, in India and worldwide.
+Firstword is Rudra Trivedi's independent practice. It builds smarter B2B growth systems: GTM Systems (revenue systems, signals, outbound and evals) for B2B businesses in any sector, and Workflow Automation for SMEs and teams of any kind, in India and worldwide.
 
 ---
 
@@ -17,12 +17,24 @@ Firstword is Rudra Trivedi's independent practice. It builds systems that run wi
 - A short written summary within 24 hours. The call is free; a paid audit only if the work goes deeper.
 
 ### 1. GTM Systems (`/gtm-systems`)
-- **Angle**: Find where your go-to-market leaks, then build the system that fixes it.
-- **Order of work**: positioning, then messaging, then systems, then automation.
+- **Angle**: More meetings, less guesswork. A revenue system that gets sharper every week.
+- **Four parts**: (1) Revenue Systems: positioning, ICP and messaging, pipeline stages, owners and handoffs, CRM setup, lead routing. (2) Market & Signals (intent): ICP-mapped account and contact lists with verified emails, signal tracking (new leaders, hiring, funding, competitor changes), fit and signal scoring, alerts. (3) Automated Outbound: email and LinkedIn sequences on Instantly, HeyReach or Apollo, signal-based first lines, an AI research brief with every reply, CRM logging. (4) Evals (continuous improvement, monthly retainer): weekly review of replies, positive replies and meetings, A/B tests on copy and segments, lead scoring re-tuned from outcomes, AI output evals.
+- **Process**: free diagnostic (day 1), audit (about 2 weeks), build (weeks 3 to 6, with inbox warm-up alongside), launch (weeks 6 to 8), then Evals on a monthly retainer.
 - **Includes**: positioning and messaging (ICP, buyer language, differentiation), GTM audit (funnel, CRM, follow-ups, handoffs), process and architecture (stages, owners, rules), and automation of research and intelligence work (lead routing, AI prospect briefs, meeting prep, pipeline alerts), plus outbound playbooks including LinkedIn outbound.
-- **For**: B2B founders and sales or marketing heads; owner-led SMEs; D2C brands with wholesale or retail pipelines.
-- **Pricing**: Positioning + GTM Audit, fixed scope, about two weeks, ₹20,000 (India) / $500 (international). Full GTM system builds from ₹1,00,000 / $2,500, scoped after the audit; the audit fee is credited if the build starts within 30 days.
-- **Key proof**: mple.ai, 100+ qualified demos, 36.5% LinkedIn acceptance rate, 31.6% reply rate, 20% reply-to-meeting conversion; AI reply brief saving about 30 minutes of research per lead.
+- **For**: any business that sells to businesses, in any sector: software and SaaS, climate and clean tech, manufacturing, IT and B2B services, agencies and SMEs. Founders and sales or marketing heads.
+- **Pricing**: Positioning + GTM Audit, fixed scope, about two weeks, ₹20,000 (India) / $500 (international). Single parts and the Evals retainer are quoted after the audit. The whole system end to end from ₹1,00,000 / $2,500, scoped after the audit; the audit fee is credited if the build starts within 30 days.
+- **Key proof**: mple.ai, 100+ qualified demos in a 3-month campaign, 36.5% LinkedIn acceptance rate, 31.6% reply rate, 20% reply-to-meeting conversion; AI reply brief saving about 30 minutes of research per lead.
+
+#### GTM Systems part pages
+Each part can be bought on its own (quoted after the audit), or the whole system end to end from ₹1,00,000 / $2,500 (Parts 1 to 3 built, then Evals on a monthly retainer scoped to volume).
+
+- **Part 1: Revenue Systems** (`/gtm-systems/revenue-systems`): A revenue system is the written design of how you win customers: who your ideal customer is, what you say to them, the stages a deal moves through, who owns each stage, and the CRM rules that keep it all honest. Without it, outbound, signals and automation have nothing solid to stand on. Includes: Positioning and messaging; ICP and disqualifiers; Pipeline stages; CRM setup or clean-up; Lead routing and follow-up rules; The GTM audit. Tools: HubSpot, Google Sheets, Airtable, Notion, Slack, Claude. Typical timing: Weeks 1 to 2 to Week 4. Receives from Part 4 · Evals; hands over to Part 2 · Market & Signals.
+- **Part 2: Market & Signals** (`/gtm-systems/signals`): Signal-based selling means contacting an account when something public makes it likely to need you now, such as a new sales leader, a hiring push, a funding round or a competitor change. Accounts are scored on fit and on signal separately, so your team spends its time on companies that both match your ICP and have a reason to talk. Includes: Account universe; Contacts with verified emails; Signal tracking; Fit and signal scoring; Alerts. Tools: Clay, Apollo, Lusha, Firecrawl, LinkedIn Sales Navigator, Apify, Supabase, Claude Code. Typical timing: Week 1 to Weeks 2 to 3. Receives from Part 1 · Revenue Systems; hands over to Part 3 · Automated Outbound.
+- **Part 3: Automated Outbound** (`/gtm-systems/outbound`): Automated outbound is email and LinkedIn outreach that runs on a schedule without someone sending each message by hand. Done well, it only contacts accounts that fit, opens with a real reason to talk, protects your main domain, and passes every reply to a person quickly, with the research already done. Includes: Sending setup; Email and LinkedIn sequences; Signal-based first lines; AI reply brief; CRM logging. Tools: Instantly, Smartlead, HeyReach, Konnector.ai, Apollo, Clay, Google Workspace, HubSpot. Typical timing: Week 1 to From launch. Receives from Part 2 · Market & Signals; hands over to Part 4 · Evals.
+- **Part 4: Evals** (`/gtm-systems/evals`): Evals are regular, written checks on whether a GTM system is working. Each week the results are reviewed, tests are run on copy and segments, lead scoring is re-tuned from real outcomes, and the AI parts are checked against a standard. Then the system is changed, so next week starts from what was learned. Includes: Weekly review; A/B tests; Scoring re-tunes; AI output evals; A weekly note. Tools: HubSpot reports, Google Sheets, Looker Studio, Supabase, Claude, n8n, Slack. Typical timing: Weeks 1 to 2 to Every month. Receives from Part 3 · Automated Outbound; hands over to Back to Part 1 · Revenue Systems.
+
+#### Pricing and ROI calculator (`/pricing`)
+Published ladder: free 30-minute diagnostic; Positioning + GTM Audit ₹20,000 / $500, fixed, credited against the build within 30 days; the whole GTM system from ₹1,00,000 / $2,500 (Parts 1 to 3 at the smallest scope: one ICP segment, about 2,000 target accounts, one channel, a CRM in good shape); Evals retainer scoped to volume. The calculator adjusts the build estimate for segments, market size, channels, CRM state and workflow add-ons, then uses the visitor's deal value, meetings, close rate, margin, sales cycle and running costs to show payback month and 12-month return. Estimates only; the quote comes with the audit.
 
 ### 2. Workflow Automation (`/workflow-automation`)
 - **Angle**: Your repeat work, running without you.
@@ -30,10 +42,6 @@ Firstword is Rudra Trivedi's independent practice. It builds systems that run wi
 - **Industry examples**: real estate (portal leads to WhatsApp, site-visit reminders), legal and CA firms (intake to case file, deadline tracking, retainer invoices), D2C (order alerts, COD confirmation, review requests), plus clinics, insurance, education, logistics and agencies.
 - **Pricing**: one workflow from ₹20,000 / $500; three-workflow bundle from ₹50,000 / $1,250; care plan from ₹10,000 / $250 per month.
 
-### 3. Websites That Convert (`/websites`)
-- **Angle**: A site that captures and routes leads, not just a brochure.
-- **Includes**: messaging and copy first, a fast responsive site, forms or booking wired to a CRM with lead source tracking, and a first follow-up automation.
-- **Pricing**: launch site (up to 5 pages) from ₹30,000 / $800; growth site (up to 10 pages, booking, routing, analytics) from ₹60,000 / $1,500.
 
 All prices exclude taxes where applicable. Indian clients are billed in INR, international clients in USD. Founding-client offer: the first three clients get 25% off their first project in exchange for a case study (the Positioning + GTM Audit is ₹15,000 / $375 for founding clients).
 
@@ -47,9 +55,16 @@ All prices exclude taxes where applicable. Indian clients are billed in INR, int
 - **Solution**: Firstword implemented an ICP messaging overhaul, ran founder-led LinkedIn outbound, and built an automated AI Reply Intelligence engine that delivered an in-depth AI Brief to sales reps in under 60 seconds upon every reply.
 - **Result**: 100+ enterprise demos booked, 20% reply-to-meeting conversion rate, and zero prep time per call.
 
+### Tell: Lead Intelligence (`/case-study-tell`)
+- **What it does**: A self-hosted signal engine. It listens for public signals (posts asking for help, job boards with new, long-open, reposted or filled roles, and changes on watched sites such as calls to action, pricing and GTM tools), extracts the need with a verbatim-quote check and a skeptical verifier, links it to a company, scores each signal with its own likelihood ratio and half-life into a 0 to 100 priority, finds the person to contact, and drafts an opening email from the evidence only. Code checks every draft (citations, verbatim quotes, no invented numbers, banned phrases); a draft that still fails stays empty, never a template. Results go out as a daily digest and a Google Sheet whose labels feed back into ranking.
+- **Schedule**: every 30 minutes (signals), daily at 07:30 IST (job boards, scoring, contacts, drafts, digest), Sundays (discovery and account watch). Triggered by a Cloudflare Worker.
+- **Design**: generic code plus a private YAML config pack (ICP, signals, plays, roles, tools, copy brief) loaded from private R2 storage, so it works for any B2B offer.
+- **Stack**: TypeScript, pnpm, Neon Postgres, Cloudflare R2 and Workers, GitHub Actions, Claude Haiku, Gmail, Google Sheets. Free tiers, with a hard daily cap on AI and paid lookups.
+- **Status**: new; no outcome numbers yet. Public repo: https://github.com/rudrat04/Tell---Lead-Intelligence
+
 ### Air Waterfall (`/case-study-air-waterfall`)
 - **Type**: Portfolio project (GTM Systems), live at https://enrich.f1rstword.com.
-- **What it does**: Finds the people at a company (company website, then People Data Labs, then public search results), then finds and verifies each person's work email through a cheap first waterfall: domain check, company website crawl, pattern guess, Reoon mailbox check. It stops at 0.85 confidence.
+- **What it does**: Finds the people at a company with filters (title, seniority, department, country, city, keywords, name), from free sources first (company website, Brave, Serper) and scarce credits last (People Data Labs, Tomba, Hunter). Then finds and verifies each person's work email through a 7-stage free first waterfall: domain check, company website crawl, pattern guess, mailbox check (Reoon plus free fallback checkers), then the email finders Hunter, Prospeo and Tomba, which bill only on a find and run only when the result is still unsure. A stage tracker marks where the email was found and confirmed, agreement between independent sources adds confidence, and a Saved results page lists every past result with CSV export. It stops at 0.85 confidence.
 - **Verdicts**: valid, likely, risky, invalid, not found. A guess with no independent confirmation is capped below valid; catch-all domains stay risky.
 - **Measured (small gold set of 14 known addresses)**: 0 false valid verdicts, 7 of 14 exact addresses returned, about 2.4 verifier credits per new lookup.
 - **Stack**: Node 22, TypeScript, Hono, Postgres (Neon), Drizzle, Render.
@@ -79,5 +94,5 @@ Written by Rudra Trivedi. Build stories with the method, the numbers and what br
 
 - **Email**: rudra@f1rstword.com
 - **Website**: https://f1rstword.com/
-- **Primary Focus**: GTM Systems, Workflow Automation, Websites That Convert
+- **Primary Focus**: GTM Systems, Workflow Automation
 - **Book a call**: https://meetings.hubspot.com/rudra-trivedi

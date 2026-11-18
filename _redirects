@@ -3,9 +3,14 @@
 /about.html  /about  301
 /what-i-do.html  /what-i-do  301
 /gtm-systems.html  /gtm-systems  301
+/pricing.html  /pricing  301
+/gtm-systems/revenue-systems.html  /gtm-systems/revenue-systems  301
+/gtm-systems/signals.html  /gtm-systems/signals  301
+/gtm-systems/outbound.html  /gtm-systems/outbound  301
+/gtm-systems/evals.html  /gtm-systems/evals  301
 /product-marketing.html  /gtm-systems  301
-/websites.html  /websites  301
-/website-creation.html  /websites  301
+/websites.html  /gtm-systems  301
+/website-creation.html  /gtm-systems  301
 /workflow-automation.html  /workflow-automation  301
 /industry-automations.html  /workflow-automation  301
 /case-studies.html  /case-studies  301
@@ -14,6 +19,7 @@
 /f1rstword.html  /f1rstword  301
 /case-study-air-waterfall.html  /case-study-air-waterfall  301
 /case-study-outflank.html  /case-study-outflank  301
+/case-study-tell.html  /case-study-tell  301
 /blog.html  /blog  301
 /blog/build-it-free-first.html  /blog/build-it-free-first  301
 
@@ -31,4 +37,5 @@
 # Services merged or renamed (Nov 2026)
 /product-marketing     /gtm-systems            301
 /industry-automations  /workflow-automation    301
-/website-creation      /websites               301
+/website-creation      /gtm-systems            301
+/websites              /gtm-systems            301

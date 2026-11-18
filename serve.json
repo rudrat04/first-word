@@ -59,7 +59,12 @@
     },
     {
       "source": "/website-creation",
-      "destination": "/websites",
+      "destination": "/gtm-systems",
+      "type": 301
+    },
+    {
+      "source": "/websites",
+      "destination": "/gtm-systems",
       "type": 301
     }
   ]

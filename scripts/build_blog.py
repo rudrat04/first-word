@@ -332,7 +332,7 @@ def head(title, desc, url, og_type, image, schema, extra=''):
 
 
 PERSON = {'@type': 'Person', '@id': f'{SITE}/#person', 'name': 'Rudra Trivedi',
-          'url': f'{SITE}/about', 'sameAs': [LINKEDIN], 'jobTitle': 'GTM Engineer'}
+          'url': f'{SITE}/about', 'sameAs': [LINKEDIN], 'jobTitle': 'GTM & Revenue Systems Builder'}
 ORG = {'@type': 'Organization', '@id': f'{SITE}/#org', 'name': 'Firstword', 'url': f'{SITE}/',
        'logo': {'@type': 'ImageObject', 'url': f'{SITE}/assets/f1rstword-logo.png'}}
 
@@ -423,7 +423,7 @@ def build_post(p, shell):
         <div>
           <span class="k">Written by</span>
           <h2><a class="name" href="/about" rel="author">Rudra Trivedi</a> <a class="li-link" href="{LINKEDIN}" target="_blank" rel="noopener me" aria-label="Rudra Trivedi on LinkedIn" title="Rudra Trivedi on LinkedIn">{LI_SVG}</a></h2>
-          <p>Freelance GTM engineer in Mumbai. I build go to market systems that run without you, and I write about what I build, what it costs and what breaks.</p>
+          <p>GTM and revenue systems builder in Mumbai. I build smarter B2B growth systems, and I write about what I build, what it costs and what breaks.</p>
           <div class="author-links"><a href="/about">More about me</a><a href="/case-studies">See my work</a><a href="{LINKEDIN}" target="_blank" rel="noopener">Follow on LinkedIn</a></div>
         </div>
       </aside>
@@ -440,6 +440,7 @@ def build_post(p, shell):
       Book a free diagnostic
       {ARROW}
     </button>
+    <a class="calc-btn final-calc reveal delay-2" href="/pricing#calculator">Estimate cost &amp; ROI →</a>
   </section>
 
 ''' + foot
@@ -517,6 +518,7 @@ def build_index(posts, shell):
       Book a free diagnostic
       {ARROW}
     </button>
+    <a class="calc-btn final-calc reveal delay-2" href="/pricing#calculator">Estimate cost &amp; ROI →</a>
   </section>
 
 ''' + foot
