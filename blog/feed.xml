@@ -6,7 +6,14 @@
   <atom:link href="https://f1rstword.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Build stories from go to market work by Rudra Trivedi.</description>
   <language>en</language>
-  <lastBuildDate>Tue, 10 Nov 2026 00:00:00 +0530</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0530</lastBuildDate>
+  <item>
+    <title>The first 14 days of a GTM job, before you touch a single tool</title>
+    <link>https://f1rstword.com/blog/the-first-14-days-of-a-gtm-job</link>
+    <guid isPermaLink="true">https://f1rstword.com/blog/the-first-14-days-of-a-gtm-job</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 +0530</pubDate>
+    <description>What I pull, who I talk to, what I ignore and the one page I hand over in the first 14 days of a GTM job, before touching a tool. Includes a printable checklist.</description>
+  </item>
   <item>
     <title>Build it free first: the cheapest way to find out what Apollo is worth</title>
     <link>https://f1rstword.com/blog/build-it-free-first</link>

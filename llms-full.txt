@@ -80,6 +80,12 @@ All prices exclude taxes where applicable. Indian clients are billed in INR, int
 
 Written by Rudra Trivedi. Build stories with the method, the numbers and what broke.
 
+### The first 14 days of a GTM job, before you touch a single tool (`/blog/the-first-14-days-of-a-gtm-job`)
+- **Published**: 2026-12-01
+- **Topics**: GTM, GTM audit, Revenue operations, Series
+- **Summary**: What I pull, who I talk to, what I ignore and the one page I hand over in the first 14 days of a GTM job, before touching a tool. Includes a printable checklist.
+- **Sections**: Why tools first goes wrong; Days 1 to 3: pull the data before anyone tells you the story; Days 4 to 9: talk to the people, in a specific order; The step most teams get wrong; Days 10 to 12: the ignore list; Days 13 and 14: one page, three fixes; What to do on Monday
+
 ### Build it free first: the cheapest way to find out what Apollo is worth (`/blog/build-it-free-first`)
 - **Published**: 2026-11-08
 - **Topics**: GTM, Lead enrichment, Outbound, Apollo

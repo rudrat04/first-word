@@ -105,9 +105,15 @@
   <!-- blog:start -->
   <url>
     <loc>https://f1rstword.com/blog</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://f1rstword.com/blog/the-first-14-days-of-a-gtm-job</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://f1rstword.com/blog/build-it-free-first</loc>

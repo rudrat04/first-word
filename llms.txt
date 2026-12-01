@@ -31,6 +31,7 @@
 ## Blog
 
 - [Blog](https://f1rstword.com/blog): Build stories from go to market work by Rudra Trivedi, with real numbers.
+- [The first 14 days of a GTM job, before you touch a single tool](https://f1rstword.com/blog/the-first-14-days-of-a-gtm-job): What I pull, who I talk to, what I ignore and the one page I hand over in the first 14 days of a GTM job, before touching a tool. Includes a printable checklist.
 - [Build it free first: the cheapest way to find out what Apollo is worth](https://f1rstword.com/blog/build-it-free-first): I built a cloud lead-enrichment tool on free tiers and made it log what every step cost. Here are the numbers, where free hurt, and the rule I'll use to decide whether a paid data plan like Apollo is worth it.
 
 <!-- blog:end -->
