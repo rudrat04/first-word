@@ -25,7 +25,7 @@
       items: [
         ['See proof it works', '/case-studies'],
         ['What can you do for me?', '/revenue-systems'],
-        ['How do we start?', '/revenue-systems#how'],
+        ['Where am I leaking? (4-min check)', '/self-assessment'],
         ['Who is behind this?', '/about#story'],
         ['Book a free diagnostic', '#contact']
       ]

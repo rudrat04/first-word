@@ -1,9 +1,23 @@
 {
   "name": "firstword",
   "compatibility_date": "2026-10-29",
+  // Only /api/* runs code (worker/index.js: the self-assessment PDF email). Every other path is the static site.
+  "main": "worker/index.js",
   "assets": {
     "directory": ".",
+    "binding": "ASSETS",
     "html_handling": "auto-trailing-slash",
-    "not_found_handling": "404-page"
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/api/*"]
+  },
+  // Abuse limits for /api/assessment: per visitor IP and per recipient email address.
+  "ratelimits": [
+    { "name": "RL_IP", "namespace_id": "4101", "simple": { "limit": 4, "period": 60 } },
+    { "name": "RL_EMAIL", "namespace_id": "4102", "simple": { "limit": 2, "period": 60 } }
+  ],
+  // RESEND_API_KEY is a secret: local in .dev.vars, production in the Cloudflare dashboard. Never put it here.
+  "vars": {
+    "MAIL_FROM": "Rudra Trivedi <results@f1rstword.com>",
+    "OWNER_EMAIL": "rudra@f1rstword.com"
   }
 }

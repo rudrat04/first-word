@@ -1,19 +1,19 @@
 {
-  "name": "Firstword - Growth Ops for Early-Stage B2B SaaS",
-  "short_name": "Firstword",
-  "description": "LinkedIn Outbound, GTM & Positioning for early-stage B2B SaaS teams.",
+  "name": "Rudra Trivedi: Revenue Systems for B2B",
+  "short_name": "Rudra Trivedi",
+  "description": "End to end revenue systems for B2B: RevOps and GTM engineering.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#FFF6EE",
   "theme_color": "#FF5233",
   "icons": [
     {
-      "src": "/assets/favicon-192.png",
+      "src": "/assets/favicon-v2-192.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "/assets/favicon-512.png",
+      "src": "/assets/favicon-v2-512.png",
       "sizes": "512x512",
       "type": "image/png"
     }

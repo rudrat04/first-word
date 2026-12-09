@@ -14,3 +14,12 @@ node_modules
 # Blog sources and build script (only the generated HTML ships)
 content
 scripts
+
+# Worker code, local secrets and build output (never publish)
+worker
+.dev.vars
+.dev.vars*
+.wrangler
+
+# Local planning files (never publish)
+plans

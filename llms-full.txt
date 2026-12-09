@@ -27,6 +27,13 @@ Firstword is Rudra Trivedi's independent practice. It builds end to end revenue 
 - **Key proof**: an AI B2B startup, 100+ qualified demos in a 3-month campaign, 36.5% LinkedIn acceptance rate, 31.6% reply rate, 20% reply-to-meeting conversion; AI reply brief saving about 30 minutes of research per lead.
 - **Bottom-of-funnel proof**: at an AI B2B startup (year two, no CRM), rebuilt the shared sales sheet into the first real pipeline: 300+ leads found that were never logged, every lead mapped to its source, daily automatic data fixes, an activity log, lead routing, acquisition and retention metrics, and customer routing to CS after onboarding with activation and renewal tracking, for 5 sales reps and about 50 customers. Result: faster follow-ups, cleaner sales-to-CS handoffs and quicker renewal activation.
 
+
+### Revenue leak self-assessment (`/self-assessment`)
+- **What it is**: a free, 21-question check for B2B teams, about 4 minutes. For visitors who are not sure yet and do not want a call first.
+- **Parts**: your business (7 context questions), finding and winning customers (5), after the sale and your data (5), what you want (4).
+- **Output**: a leak map over the seven bowtie stages plus data and reporting, each marked leaking, patchy, solid, not visible ("not sure" answers) or not yet relevant, and up to three stages to start with, each with a first fix and a metric to watch. No invented benchmarks.
+- **Data**: results show on the page without an email. Sending answers to Rudra is an explicit opt-in (name, email, optional website); he replies within a day.
+
 ---
 
 ## Case Studies and Projects
@@ -92,4 +99,6 @@ Written by Rudra Trivedi. Build stories with the method, the numbers and what br
 - **Email**: rudra@f1rstword.com
 - **Website**: https://f1rstword.com/
 - **Primary Focus**: End to end B2B revenue systems (RevOps and GTM engineering)
-- **Book a call**: https://meetings.hubspot.com/rudra-trivedi
+- **Book a call**: https://cal.com/rudra-trivedi-gtm/30min
+- **LinkedIn**: https://www.linkedin.com/in/rudra-trivedi-t04/
+- **X (Twitter)**: https://x.com/rudra__04 (@rudra__04)

@@ -1,0 +1,5 @@
+# Copy to .dev.vars for local testing. Never commit .dev.vars.
+# Production: Cloudflare dashboard > Workers > firstword > Settings > Variables and Secrets.
+RESEND_API_KEY=
+# 1 = build the PDF and emails but do not send them
+DRY_RUN=1

@@ -3,12 +3,22 @@
 Personal brand and portfolio site for **Rudra Trivedi**, a freelance GTM engineer in Mumbai. It serves two audiences equally: **potential clients** (founders, business owners, sales/marketing heads) and **recruiters**. The site leads with *who he is* (character, beliefs), then shows proof (work) and services.
 
 - Live: https://f1rstword.com · Repo: `rudrat04/first-word` (branch `main`)
-- Contact: rudra@f1rstword.com · LinkedIn: linkedin.com/in/rudra-trivedi-t04
+- Contact: rudra@f1rstword.com · LinkedIn: linkedin.com/in/rudra-trivedi-t04 · X: x.com/rudra__04 (footer icon, `sameAs`, `twitter:site`/`twitter:creator`)
 - Org name in schema: **Firstword** (`alternateName` f1rstword). Project/product: **f1rstword** (account copilot for B2B sales).
 
 ## Stack, commands, deploy
 
-Plain static HTML/CSS/JS. **No framework, no build step, no bundler.**
+Plain static HTML/CSS/JS. **No framework, no build step, no bundler** for pages. One exception (10 Dec 2026): a small Cloudflare Worker in `worker/` answers **only `/api/*`** (`run_worker_first` in `wrangler.jsonc`); every other path is still served as static files through `env.ASSETS`.
+
+### Worker: self-assessment email + PDF (`/api/assessment`)
+
+- Files: `worker/index.js` (route, checks, sending), `worker/core.js` (**the one scoring/verdict/fit source**: inlined into `self-assessment.html` by `build_assessment.py`, imported by the Worker), `worker/data.js` (**generated** by `build_assessment.py`, do not edit), `worker/pdf.js` (pdf-lib, standard fonts, every string passed through `clean()` so non-WinAnsi input cannot crash it), `worker/emails.js` (visitor copy + Rudra's lead email; all user input HTML-escaped). Edit questions in `build_assessment.py`, logic in `core.js`, then rerun the build.
+- Flow: the page POSTs JSON (or a plain form post without JS, answered with an HTML page). The Worker re-scores on the server, then sends **Rudra's email first** (all answers, leak map, verdict, internal fit, PDF, reply-to = visitor), then the **visitor's email** (verdict, Cal booking button for "now"/"diy", top 3 fixes, PDF, reply-to = Rudra). If Rudra's send fails the page falls back to Formspree `xbdnlrwr`, so the lead is never lost; if only the visitor's fails, Rudra gets a "send it by hand" note.
+- Abuse limits: same-origin check, 20 KB body cap, every required answer must be a known label, email format check, honeypot `_gotcha`, Workers rate limits `RL_IP` (4/min) and `RL_EMAIL` (2/min). These are per-minute throttles counted per Cloudflare location, not a daily cap: a determined sender could still mail one address ~120 times an hour. Real fixes if abuse appears (both need Rudra's OK): a daily per-address cap in KV, or Cloudflare Turnstile (adds a third-party script).
+- Email: **Resend**, from `results@f1rstword.com` (`MAIL_FROM`, `OWNER_EMAIL` are plain vars in `wrangler.jsonc`). The **`RESEND_API_KEY` secret** lives in `.dev.vars` locally (gitignored and in `.assetsignore`; never print it) and in the Cloudflare dashboard (Workers > firstword > Settings > Variables and Secrets) in production. Never put it in `wrangler.jsonc`.
+- Local test: `npm run worker` (Wrangler on :8787 serves the whole site plus the API). With `DRY_RUN=1` in `.dev.vars` the API returns the PDF (base64) and both emails as JSON and sends nothing. `npm run dev` (serve on :8765) has no API, so the page falls back to Formspree there. Never send real test emails to anyone but Rudra.
+- Booking link for the assessment: Cal.com `https://cal.com/rudra-trivedi-gtm/30min` (only `?notes=` with the top leak, never name or email). Every booking link on the site (nav CTA, contact modal, success screens) uses the same Cal.com link since 10 Dec 2026; HubSpot Meetings is retired.
+- Verdicts (page, email and PDF): **now** (B2B, 3+ leaks or blind spots, or 2+ and wants it this month/quarter, not just exploring) shows a big coral Cal button; **diy** a small "second pair of eyes" link; **good** and **nofit** (consumer/local, or solo founder with no customers) no booking ask. Fit (High/Medium/Low out of 9) is internal only.
 
 ```bash
 npm install          # once (only dev dependency: serve)
@@ -16,9 +26,10 @@ npm run dev          # serve . -l 8765 -c serve.json  ->  http://localhost:8765
 ```
 
 - `serve.json`: `cleanUrls: true`, 301s for old URLs. Production uses `_redirects` (and `wrangler.jsonc`, Cloudflare Workers static assets, `html_handling: auto-trailing-slash`, `404.html` for not found).
+- Cloudflare Workers Builds installs `package.json` deps (pdf-lib, wrangler) and bundles `worker/` on deploy: check the first deploy's build log after the Worker was added.
 - **Deploy = push to `main`.** Cloudflare redeploys in about 40 seconds. Never push unless Rudra asks; he often says "keep it local until I'm sure".
 - `.assetsignore` keeps repo files out of the published site (config, `package*.json`, `*.md`, `node_modules`). This file (`CLAUDE.md`) is not published.
-- `_headers`: `/assets/*` is `Cache-Control: immutable, max-age=1 year`. **When you change a file in `/assets/` that is already live, rename it or bump its query string** (for example `guide.js?v=8` -> `v=9` on every page that links it; it is `v=8` now). Other headers: HSTS, nosniff, strict-origin referrer.
+- `_headers`: `/assets/*` is `Cache-Control: immutable, max-age=1 year`. **When you change a file in `/assets/` that is already live, rename it or bump its query string** (for example `guide.js?v=8` -> `v=9` on every page that links it; it is `v=9` now). Other headers: HSTS, nosniff, strict-origin referrer.
 - `_redirects`: 301 from every `/x.html` to `/x`. **Add a line for each new page.** Old service slugs redirect to the current pages.
 - Clean URLs everywhere: link to `/about`, never `/about.html`.
 
@@ -26,9 +37,10 @@ npm run dev          # serve . -l 8765 -c serve.json  ->  http://localhost:8765
 
 | Route | File | Purpose |
 |---|---|---|
-| `/` | `index.html` | Hero, Who I am (4 traits), What I do (1 service card linking /revenue-systems), My work (6 cards in a `.projects-grid.carousel` with arrows and dots, plus the Experience card), What I believe (3), final CTA |
+| `/` | `index.html` | **v2, 9 Dec 2026**: hero (photo, name, promise line, "Book a free diagnostic" + "See my work" buttons, a small "Hiring? My experience · Resume" line), `#services` "I build revenue systems for B2B." with a lean SVG bowtie `#mbt` (7 SVG stage tabs, one leak + one metric per stage copied word for word from /revenue-systems, all panels show without JS) + 3-step how strip, `#projects` work tabs `#wk` (Client work 3 / Things I built 4, plain grids, both show without JS), proof strip (100+ demos, 36.5% acceptance, 300+ lost leads, 4 tools built; each links to its source), `#about` Who I am (traits, `#beliefs` mini list, Experience card), `#writing` Latest writing (2 newest posts between `home-posts:start/end`, filled by `build_blog.py`) + Follow on X/LinkedIn, final CTA with "Say hi on X". Motion: `fwAuto` advances the bowtie every ~3s (stops on first tap) and `fwRoll` auto-scrolls the work grids as swipe carousels at 640px and below (pauses 6s after a touch); both are off for reduced motion and only run on screen. Revenue Systems uses the same helpers for its bowtie and the `#proof` stories on mobile. Keep the four anchor IDs: every nav links them |
 | `/about` | `about.html` | Story, beliefs, outside work, four-AI character cards, Right now note, experience timeline, skills, resume, jump links |
 | `/revenue-systems` | `revenue-systems.html` | **The one service page** (v3, 9 Dec 2026; copy source `plans/revenue-systems-v3-copy.md`). Outcome-led, no deliverable lists, no prices; specifics only in Proof. Order: hero (H1 "Fix the leaks. Build the system. Grow the revenue.", CTA "Find my leaks: free 30-min call"), `#picture` the bigger picture (revenue leaks quietly; interactive bowtie `#bowtie`, after Jacco van der Kooij's bowtie model (credited under the card): 7 SVG stages Awareness, Education, Selection, Commit, Onboarding, Impact, Growth grouped as Demand / Acquisition / Retention / Expansion; tapping a stage or its tab shows "Sound familiar?" leaks and 3 metrics to watch (names and definitions only, never numbers). Tabs follow the ARIA tab pattern; without JS all 7 panels show), `#fix-or-build` (two ways in), `#changes` before/after, `#how` (4 principle titles + 3-step path), `#proof` (two before/after story cards), mid CTA `#start` (above the FAQ), `#why-me` (photo + founder's-office line), `#faq` (4 questions). Kept deliberately short (about 400 visible words, trimmed 9 Dec 2026 because Rudra found it too wordy): one line per idea, principles as titles only, no fit-check section. All page CSS is inline |
+| `/self-assessment` | `self-assessment.html` | **Generated** by `python3 scripts/build_assessment.py` (questions, scoring, result copy and page shell copied from `revenue-systems.html`; rebuild after site-wide edits). 21 questions in 4 parts; scored questions map to the 7 bowtie stages + Data and reporting, bands Leaking / Patchy / Solid / Can't see it ("Not sure") / Not yet ("doesn't apply"), no invented benchmarks. Results show on the page with no email gate; results include a verdict ("Do you need me?"). "Email me my results" is an explicit opt-in that posts to the Worker `/api/assessment` (see Worker section): PDF to the visitor, full answers to Rudra; Formspree `xbdnlrwr` is only the fallback. Form fields are named by question id (`sell`, `s_target`...). Linked from every contact modal (`.modal-assess`, removed on this page), the home and Revenue Systems CTAs, the footer and the guide. Never test by submitting for real: stub `fetch` |
 | `/case-studies` | `case-studies.html` | **Client work only** (AI B2B startup outbound, AI Reply Brief, Sales pipeline rebuild); hero links to /projects |
 | `/projects` | `projects.html` | **Own builds only** (f1rstword, Air Waterfall, Outflank, Tell), made from case-studies.html on 9 Dec 2026 |
 | `/case-study-ai-startup` (was `/case-study-mpleai`), `/case-study-ai-reply-brief`, `/case-study-sales-pipeline` (case studies, root files); `/projects/f1rstword`, `/projects/air-waterfall`, `/projects/outflank`, `/projects/tell` (files in `projects/`, moved 9 Dec 2026 from `/f1rstword` and `/case-study-*`, old URLs 301) | see routes | Project write-ups. Each ends with a `.svc-bridge` card ("The service behind this project") linking to GTM Systems |
@@ -37,13 +49,13 @@ npm run dev          # serve . -l 8765 -c serve.json  ->  http://localhost:8765
 
 Services were collapsed into **one service, Revenue Systems** on 9 Dec 2026: end to end B2B revenue systems (RevOps + GTM engineering, leaning RevOps), covering top of funnel (ICP, signals, outbound) and bottom of funnel (lead routing, follow-ups, CRM, pipeline reporting). `/what-i-do`, `/gtm-systems` and its four part pages, `/workflow-automation` and `/pricing` were deleted and 301 to `/revenue-systems` (in `_redirects` and `serve.json`), as do all older service slugs. Their generators (`build_parts.py`, `build_pricing.py`, `calc.js`, `content/gtm-parts/`) were removed; git history has them. Do not re-add part pages, Workflow Automation, a websites service or a pricing page unless Rudra asks.
 
-**No prices anywhere on the site** (removed 9 Dec 2026 at Rudra's request): pricing is "quoted after the free diagnostic". Do not publish prices, a calculator or an ROI button unless Rudra asks. The main CTA everywhere is a **free 30-minute diagnostic** (contact modal + HubSpot Meetings link `meetings.hubspot.com/rudra-trivedi`); case study closing CTAs say "Book a free diagnostic". The contact modal asks "What do you need help with?" with problem options (right accounts, outreach, leads going cold, CRM and pipeline reporting, the whole system, not sure).
+**No prices anywhere on the site** (removed 9 Dec 2026 at Rudra's request): pricing is "quoted after the free diagnostic". Do not publish prices, a calculator or an ROI button unless Rudra asks. The main CTA everywhere is a **free 30-minute diagnostic** (contact modal + Cal.com link `cal.com/rudra-trivedi-gtm/30min`); case study closing CTAs say "Book a free diagnostic". The contact modal asks "What do you need help with?" with problem options (right accounts, outreach, leads going cold, CRM and pipeline reporting, the whole system, not sure).
 
 Shared UI assets: `assets/ui.css?v=1` (bands, step cards, carousels) and `assets/ui.js?v=1` (carousel arrows/dots, hidden when nothing overflows) are linked on home, Revenue Systems and Tell. `assets/offer.css` (fit cards) is used by Revenue Systems; `assets/offer.js` (currency toggle) is now a no-op since no prices remain. Bump `?v=` everywhere after editing. Tell (`rudrat04/Tell---Lead-Intelligence`) is a public repo with **no license**: never call it open source.
 
 Other files: `sitemap.xml`, `robots.txt`, `llms.txt`, `llms-full.txt`, `site.webmanifest`, `.well-known/security.txt`, `assets/` (images, favicons, resume PDF, `fonts/`, `guide.js`, `guide.css`).
 
-Nav: Home ▾ (Who I am, My work, What I do, What I believe, Home page) · About ▾ (My story, What I believe, Experience) · Services (plain link to `/revenue-systems`) · Work ▾ (two groups: Case studies: AI B2B startup, AI Reply Brief, Sales pipeline, All case studies; Projects: f1rstword, Air Waterfall, Outflank, Tell, All projects; group headings are `li.dd-group`) · Blog (plain link) · Resume (plain link) · Free diagnostic (mobile header: "Free call"). Footer has a Navigate column and a Services column (Revenue Systems, How we start, Common questions). Case-study `.svc-bridge` cards point to Revenue Systems with chips Targeting / Outreach / Follow-up / CRM & pipeline, and project tags say "Revenue Systems".
+Nav: Home ▾ (Who I am, My work, What I do, What I believe, Home page) · About ▾ (My story, What I believe, Experience) · Revenue Systems (plain link to `/revenue-systems`, renamed from Services 9 Dec 2026; 901 to 1100px uses tighter link padding so it fits) · Work ▾ (two groups: Case studies: AI B2B startup, AI Reply Brief, Sales pipeline, All case studies; Projects: f1rstword, Air Waterfall, Outflank, Tell, All projects; group headings are `li.dd-group`) · Blog (plain link) · Resume (plain link) · Free diagnostic (mobile header: "Free call"). Footer has a Navigate column and a Revenue Systems column (Overview, Self-assessment, How we start, Common questions). Case-study `.svc-bridge` cards point to Revenue Systems with chips Targeting / Outreach / Follow-up / CRM & pipeline, and project tags say "Revenue Systems".
 
 Projects: Air Waterfall's repo (`rudrat04/air-waterfall`) is **private**, so link its live app `https://enrich.f1rstword.com`, not the code. Outflank (`rudrat04/outflank`, template `rudrat04/outflank-template`) is public, MIT.
 
@@ -51,7 +63,7 @@ Projects: Air Waterfall's repo (`rudrat04/air-waterfall`) is **private**, so lin
 
 - Source: `content/blog/<slug>/article.md` (front matter: slug, title, seo_title, description, date, updated, tags, optional project + project_url) and original PNGs in `images/`. `content/` and `scripts/` are in `.assetsignore`.
 - Images: convert each to `assets/blog/<slug>/<name>.webp` with `cwebp -quiet -resize 1600 0 -q 80 -m 6`, and make a 1200x630 `og.jpg` from the hero with `sips`. Every image needs alt text (the build fails without it); alt doubles as the caption.
-- Build: `python3 scripts/build_blog.py` writes `blog/<slug>.html`, `blog.html`, `blog/feed.xml`, and the `blog:start/end` blocks in `sitemap.xml`, `llms.txt`, `llms-full.txt`. The page shell (CSS, nav, footer, modal, svc-bridge) is copied from `projects/air-waterfall.html`, so rebuild after site-wide edits.
+- Build: `python3 scripts/build_blog.py` writes `blog/<slug>.html`, `blog.html`, `blog/feed.xml`, the home page `home-posts` block, and the `blog:start/end` blocks in `sitemap.xml`, `llms.txt`, `llms-full.txt`. The page shell (CSS, nav, footer, modal, svc-bridge) is copied from `projects/air-waterfall.html`, so rebuild after site-wide edits.
 - Shortcut: the `content-studio` skill (`~/.claude/skills/content-studio`) writes posts in this format, and `python3 ~/.claude/skills/content-studio/scripts/publish_to_site.py <content-folder>` does the copy, WebP, og.jpg, redirect and rebuild in one go.
 - Each new post also needs a `_redirects` line (`/blog/<slug>.html`). Posts are written by Rudra; the byline links `/about` and his LinkedIn. Cross-post to Substack a few days later with an "Originally published on f1rstword.com" link.
 
@@ -62,6 +74,10 @@ Projects: Air Waterfall's repo (`rudrat04/air-waterfall`) is **private**, so lin
 - A site-wide change (nav link, footer text, a new CSS rule) must be applied to **every page**. Do it with a small Python script that asserts each replacement matches exactly once, then verify with grep. Skip `404.html` unless it is relevant.
 - A new page should be created by copying the closest existing page (service page for content pages, `about.html` for card-heavy pages), then editing. Keep the nav, footer, modal and script blocks identical.
 - Scratch scripts used earlier lived outside the repo; the 31 icon SVGs are inline in `about.html` and the case study pages. Copy from there.
+
+## Logo (9 Dec 2026)
+
+Logo E, "RT in a bubble": a coral speech bubble (2px ink outline, hard ink shadow, tilted -4deg) with cream Fraunces 900 "RT", next to the wordmark "Rudra" (Fraunces) + "Trivedi" (Caveat, coral-dark). The nav `.mark` and footer `.mark-sm` hold it as an inline SVG. Favicons: `assets/favicon-v2.ico` and `favicon-v2-{16,32,48,180,192,512}.png` (180 has a cream background; 16 to 48 are flat, no tilt or shadow). Concepts and the canvas renderer that made the PNGs are in `plans/logo-concepts.html` and `plans/render-logo.html` (not committed).
 
 ## Design system
 
@@ -121,7 +137,7 @@ Extra pastel tints used for card panels and icon circles: peach `#FFD5A0`, pink 
 | Final CTA | `.final-cta` | Reverse sunset gradient, big Fraunces headline, opens contact modal |
 | Service bridge | `.svc-bridge` > `.svc-bridge-note` (Caveat tag) + `.svc-bridge-art.tint-*` (service's 240x128 SVG from the home card) + `.svc-bridge-body` (kicker, h3, `.svc-bridge-chips`, `.svc-bridge-btns`) | End of each case study; CSS inlined on those pages |
 | Project wordmark | `.cs-wordmark` (case study header), `.cb-wordmark` (case studies banner) | Sticker-style Fraunces name for projects with no logo |
-| Contact modal | `#contactModal`, `openContactModal()` | Formspree `xbdnlrwr`; asks service, business type, team size, what's not working; HubSpot Meetings link |
+| Contact modal | `#contactModal`, `openContactModal()` | Formspree `xbdnlrwr`; asks service, business type, team size, what's not working; Cal.com booking link |
 | Footer | `footer`, `.footer-top`, `.footer-cols` | Ink background |
 
 ### Illustration system (all inline SVG, no image files, no stock art)
@@ -139,7 +155,7 @@ Extra pastel tints used for card panels and icon circles: peach `#FFD5A0`, pink 
 - Short line: "Smarter B2B growth systems." Footer: "GTM & revenue systems builder from Mumbai. I build smarter B2B growth systems. Curious, hands on, straight talking."
 - One service: Revenue Systems, with two ways in: **Fix** (a system that leaks money) and **Build** (outgrown founder-led sales and spreadsheets). Hero: "Fix the leaks. Build the system. Grow the revenue." Lead with the bigger picture (revenue leaks quietly across targeting, messaging, follow-up and existing customers, and nobody owns the whole picture), not a list of what gets built.
 - Hero titles are short and outcome-led. Bottom-of-funnel work Rudra has really built (confirmed 9 Dec 2026): lead routing and handoff, follow-up automation, CRM setup and cleanup, pipeline reporting. Do not invent numbers for these. The one bottom-of-funnel story is the AI B2B startup sales sheet rebuild, written up at `/case-study-sales-pipeline` (9 Dec 2026; outcomes qualitative only) (see Copy and tone rules).
-- Home order: Hero, Who I am, What I do, My work (Case studies grid of 3, then Projects carousel of 4), What I believe, CTA.
+- Home order (v2): Hero, What I do (lean bowtie + how strip), My work (tabs), proof strip, Who I am (traits + beliefs + experience), Latest writing + follow, CTA.
 
 ### Copy and tone rules
 
@@ -151,7 +167,7 @@ Extra pastel tints used for card panels and icon circles: peach `#FFD5A0`, pink 
 
 ## SEO and AEO conventions (already in place, keep consistent)
 
-- `<title>`: `Topic: benefit | Rudra Trivedi`; one `<meta name="description">`; `<link rel="canonical">`; full Open Graph and Twitter tags; `og-image.png` 1200x630; `theme-color #FF5233`.
+- `<title>`: `Topic: benefit | Rudra Trivedi`; one `<meta name="description">`; `<link rel="canonical">`; full Open Graph and Twitter tags; `og-image-v2.jpg` 1200x630 (logo + hero lines, made 9 Dec 2026); `theme-color #FF5233`.
 - JSON-LD `@graph` per page. Shared IDs: `https://f1rstword.com/#person`, `#org`, `#website`. Service pages: `Service` + `BreadcrumbList` + `FAQPage`. Case studies: `Article` + `BreadcrumbList`. About: `ProfilePage`.
 - **FAQ rule:** every FAQ in JSON-LD must also appear as visible text on the page, and vice versa. Do not repeat the page's own "Best for" or "What you get" copy as FAQ answers.
 - Content must be real HTML in the initial response (no JS-rendered content). All links are crawlable `<a href>`.

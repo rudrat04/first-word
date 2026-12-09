@@ -272,7 +272,7 @@ def parse_post(path):
     hero = f'assets/blog/{meta["slug"]}/01-hero.webp'
     meta['card_img'] = hero if os.path.exists(os.path.join(ROOT, hero)) else None
     og = f'assets/blog/{meta["slug"]}/og.jpg'
-    meta['og'] = f'{SITE}/{og}' if os.path.exists(os.path.join(ROOT, og)) else f'{SITE}/assets/og-image.png'
+    meta['og'] = f'{SITE}/{og}' if os.path.exists(os.path.join(ROOT, og)) else f'{SITE}/assets/og-image-v2.jpg'
     return meta
 
 
@@ -318,11 +318,11 @@ def head(title, desc, url, og_type, image, schema, extra=''):
   <meta property="twitter:title" content="{esc(title)}">
   <meta property="twitter:description" content="{esc(desc)}">
   <meta property="twitter:image" content="{image}">
-  <link rel="icon" type="image/x-icon" href="/assets/favicon.ico">
-  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicon-180.png">
-  <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png">
+  <link rel="icon" type="image/x-icon" href="/assets/favicon-v2.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-v2-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-v2-16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicon-v2-180.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-v2-192.png">
   <meta name="theme-color" content="#FF5233">
 
   <script type="application/ld+json">
@@ -409,7 +409,7 @@ def build_post(p, shell):
   <main class="post-body">
     <article class="post-inner">
       <div class="post-top">
-        <a href="/blog" class="back-btn">← All posts</a>
+        <a href="/blog" class="back-btn">← All blogs</a>
         {tags_html(p['tags'])}
       </div>
       <p class="cs-updated">Published <time datetime="{p['date'].isoformat()}">{nice_date(p['date'])}</time>{updated}</p>
@@ -476,10 +476,10 @@ def build_index(posts, shell):
           <h2>{esc(p['title'])}</h2>
           <p>{esc(p['description'])}</p>
           {tags_html(p['tags'])}
-          <span class="go">Read the post →</span>
+          <span class="go">Read the blog →</span>
         </div>
       </a>''')
-    return head(title, desc, url, 'website', f'{SITE}/assets/og-image.png', schema) + style + f'''</head>
+    return head(title, desc, url, 'website', f'{SITE}/assets/og-image-v2.jpg', schema) + style + f'''</head>
 
 <body>
 
@@ -503,7 +503,7 @@ def build_index(posts, shell):
   </svg>
 
   <main class="post-body">
-    <h2 class="kicker" style="text-align:center;font-size:.82rem;font-weight:700;text-transform:uppercase;letter-spacing:.14em;color:var(--coral-dark);margin:0 0 1.5rem">Latest posts</h2>
+    <h2 class="kicker" style="text-align:center;font-size:.82rem;font-weight:700;text-transform:uppercase;letter-spacing:.14em;color:var(--coral-dark);margin:0 0 1.5rem">Latest blogs</h2>
     <div class="blog-list">
 {chr(10).join(cards)}
     </div>
@@ -592,7 +592,18 @@ def main():
             lf += f'- **Related project**: {p["project"]} ({p["project_url"]})\n'
         lf += '\n'
     replace_block(os.path.join(ROOT, 'llms-full.txt'), '<!-- blog:start -->', '<!-- blog:end -->', lf, '---\n\n## Contact')
-    print('blog.html, blog/feed.xml, sitemap.xml, llms.txt, llms-full.txt updated')
+    # home page: two newest posts between the home-posts markers
+    hp = ''
+    for p in posts[:2]:
+        img = ''
+        if p['card_img']:
+            w, h = webp_size(os.path.join(ROOT, p['card_img']))
+            img = f'<img src="/{p["card_img"]}" alt="" width="{w}" height="{h}" loading="lazy" decoding="async">'
+        hp += (f'        <a class="pm-card" href="{p["path"]}">{img}<div class="pm-body">'
+               f'<span class="pm-meta"><time datetime="{p["date"].isoformat()}">{p["date"].day} {p["date"].strftime("%B %Y")}</time> · {p["minutes"]} min read</span>'
+               f'<h3>{html.escape(p["title"])}</h3><span class="pm-go">Read the blog →</span></div></a>\n')
+    replace_block(os.path.join(ROOT, 'index.html'), '<!-- home-posts:start -->', '<!-- home-posts:end -->', hp, '')
+    print('blog.html, blog/feed.xml, sitemap.xml, llms.txt, llms-full.txt, index.html updated')
 
 
 if __name__ == '__main__':

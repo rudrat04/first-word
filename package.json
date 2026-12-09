@@ -2,9 +2,14 @@
   "name": "rudra-trivedi-portfolio",
   "private": true,
   "scripts": {
-    "dev": "serve . -l 8765 -c serve.json"
+    "dev": "serve . -l 8765 -c serve.json",
+    "worker": "wrangler dev --port 8787"
   },
   "devDependencies": {
-    "serve": "^14.2.4"
+    "serve": "^14.2.4",
+    "wrangler": "^4.172.1"
+  },
+  "dependencies": {
+    "pdf-lib": "^1.17.1"
   }
 }
