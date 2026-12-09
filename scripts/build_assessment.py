@@ -156,7 +156,7 @@ main = f'''  <main id="main">
   <section class="hero rs-hero as-hero">
     <div class="hero-eyebrow"><span class="dot"></span> Free self-assessment</div>
     <h1 class="hero-headline"><span>Where is your</span> <span>revenue leaking?</span></h1>
-    <p class="hero-sub">{TOTAL} plain questions, about 4 minutes. Your leak map shows up on this page, no email needed.</p>
+    <p class="hero-sub">{TOTAL} plain questions, about 4 minutes. At the end, your leak map shows here and a PDF copy goes to your inbox.</p>
     <div class="hero-ctas"><a class="cta-btn" href="#assessment">Start the check <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
   </section>
 
@@ -170,6 +170,22 @@ main = f'''  <main id="main">
       <form id="asForm" class="as-form" action="/api/assessment" method="POST">
         <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none !important" aria-hidden="true">
 {steps_html}
+
+        <fieldset class="as-send" id="as-send">
+          <legend class="as-legend"><span class="as-step-n">Last step</span>Where should I send your results?</legend>
+          <p class="as-send-sub">Your leak map and verdict show on the next screen, and a one-page PDF with your first fixes goes to your inbox.</p>
+          <div class="as-fields">
+            <label>Name<input type="text" name="name" autocomplete="name" required minlength="2"></label>
+            <label>Work email<input type="email" name="email" autocomplete="email" required></label>
+            <label class="as-wide">Company website <small>(optional)</small><input type="text" name="website" autocomplete="url" placeholder="company.com"></label>
+          </div>
+          <input type="hidden" name="from" value="">
+          <button type="submit" class="cta-btn as-submit">Show my results <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          <p class="as-send-msg" role="alert" hidden></p>
+          <p class="as-note">Your answers come to me too, so if you write back I already have the context. No newsletter, no sharing.</p>
+          <p class="as-or">Rather talk it through? <a class="link-btn" href="{CAL}" target="_blank" rel="noopener">Book a free 30-min call</a></p>
+        </fieldset>
+
         <div class="as-nav">
           <button type="button" class="svc-btn as-back">← Back</button>
           <button type="button" class="cta-btn as-next">Next <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
@@ -177,7 +193,7 @@ main = f'''  <main id="main">
 
         <section class="as-results" id="as-results" aria-labelledby="as-res-h" hidden>
           <header class="as-step-head"><span class="as-step-n">Your leak map</span><h2 id="as-res-h" tabindex="-1">Here is where it leaks.</h2>
-            <p class="as-summary"></p></header>
+            <p class="as-summary"></p><p class="as-done" role="status" hidden></p></header>
           <div class="as-verdict" aria-live="polite"><p class="as-v-kicker">Do you need me?</p><h3 class="as-v-title"></h3><p class="as-v-line"></p>
             <p class="as-v-cta" hidden><a class="cta-btn" href="{CAL}" target="_blank" rel="noopener"><span></span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><small></small></p>
             <p class="as-v-soft" hidden><a href="{CAL}" target="_blank" rel="noopener"></a></p></div>
@@ -188,20 +204,6 @@ main = f'''  <main id="main">
           <p class="as-more">How the stages connect: <a href="/revenue-systems#picture">the full bowtie on Revenue Systems</a>.</p>
         </section>
 
-        <fieldset class="as-send" id="as-send">
-          <legend class="as-legend">Email me my results</legend>
-          <p class="as-send-sub">Get your leak map, verdict and first fixes as a one-page PDF. I see your answers too, so if you write back, I already have the context.</p>
-          <div class="as-fields">
-            <label>Name<input type="text" name="name" autocomplete="name" required minlength="2"></label>
-            <label>Work email<input type="email" name="email" autocomplete="email" required></label>
-            <label class="as-wide">Company website <small>(optional)</small><input type="text" name="website" autocomplete="url" placeholder="company.com"></label>
-          </div>
-          <input type="hidden" name="from" value="">
-          <button type="submit" class="cta-btn as-submit">Email me the PDF <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-          <p class="as-note">Sent only when you press the button: the PDF to you, your answers to me. No newsletter, no sharing.</p>
-          <p class="as-done" role="status" hidden></p>
-          <p class="as-or">Rather talk it through? <a class="link-btn" href="{CAL}" target="_blank" rel="noopener">Book a free 30-min call</a></p>
-        </fieldset>
       </form>
     </div>
   </section>
@@ -247,7 +249,7 @@ CSS = r'''
 .as-nav{display:none;justify-content:space-between;gap:1rem;margin-top:.5rem}
 .as-js .as-nav{display:flex}
 .as-nav .as-back[hidden]{visibility:hidden;display:inline-flex}
-.as-nav .as-next{margin-left:auto}
+.as-nav .as-next{margin-left:auto}.as-js .as-nav .as-next[hidden]{display:none}.as-send+.as-nav{margin-top:-1rem}
 .as-results{margin-top:.5rem}
 .as-summary{font-size:1.05rem;color:var(--ink)!important}
 .as-map{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
@@ -288,8 +290,8 @@ CSS = r'''
 .as-fit{margin:1.2rem 0 0;padding:.8rem 1rem;border:2px dashed var(--ink);border-radius:14px;background:#FFF1B8;font-size:.95rem}
 .as-more{margin-top:1rem;font-size:.92rem}
 .as-more a{color:var(--coral-dark);font-weight:700}
-.as-send{margin:2.25rem 0 0;padding:1.3rem 1.3rem 1.1rem;border:2px solid var(--ink);border-radius:22px;background:var(--cream-2);box-shadow:5px 5px 0 var(--ink);min-width:0}
-.as-send .as-legend{font-size:1.4rem;float:left;width:100%}
+.as-send{margin:.5rem 0 2rem;padding:1.3rem 1.3rem 1.1rem;border:2px solid var(--ink);border-radius:22px;background:var(--cream-2);box-shadow:5px 5px 0 var(--ink);min-width:0}
+.as-send .as-legend{font-size:1.4rem;float:left;width:100%;outline:none}.as-send .as-legend .as-step-n{display:block;margin-bottom:.2rem}.as-send-msg{color:var(--coral-dark);font-weight:700;margin:.6rem 0 0}.as-js .as-send-msg[hidden]{display:none}.as-done{margin:.8rem 0 0}
 .as-send-sub{clear:both;margin:0 0 1rem;color:var(--ink-soft)}
 .as-fields{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-bottom:1rem}
 .as-fields label{display:flex;flex-direction:column;gap:.3rem;font-weight:700;font-size:.88rem}
@@ -321,19 +323,20 @@ __CORE__
       }
       function progress() {
         const a = answered();
-        bar.style.width = (cur >= steps.length ? 100 : Math.round(a / TOTAL * 100)) + '%';
-        count.textContent = cur >= steps.length ? 'Done' : (a + ' of ' + TOTAL + ' answered');
+        bar.style.width = (cur > steps.length ? 100 : cur === steps.length ? 96 : Math.round(a / TOTAL * 100)) + '%';
+        count.textContent = cur > steps.length ? 'Done' : cur === steps.length ? 'Last step' : (a + ' of ' + TOTAL + ' answered');
       }
       function go(i, focus) {
         cur = i;
         steps.forEach((s, j) => s.hidden = j !== i);
-        results.hidden = i < steps.length; send.hidden = i < steps.length;
-        back.hidden = i === 0;
-        form.querySelector('.as-nav').style.display = i >= steps.length ? 'none' : '';
-        next.firstChild.textContent = i === steps.length - 1 ? 'See my leak map ' : 'Next ';
+        send.hidden = i !== steps.length; results.hidden = i !== steps.length + 1;
+        back.hidden = i === 0; next.hidden = i >= steps.length;
+        form.querySelector('.as-nav').style.display = i > steps.length ? 'none' : '';
+        next.firstChild.textContent = i === steps.length - 1 ? 'See my results ' : 'Next ';
         progress();
         if (focus) {
-          const h = (i < steps.length ? steps[i] : results).querySelector('h2');
+          const h = i < steps.length ? steps[i].querySelector('h2') : i === steps.length ? send.querySelector('legend') : results.querySelector('h2');
+          if (i === steps.length) h.tabIndex = -1;
           document.getElementById('assessment').scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
           h.focus({preventScroll: true});
         }
@@ -415,28 +418,29 @@ __CORE__
 
       form.addEventListener('submit', async ev => {
         ev.preventDefault();
-        if (cur < steps.length) return;
+        if (cur !== steps.length) return;
         const name = form.elements['name'], email = form.elements['email'];
         if (!name.checkValidity() || !email.checkValidity()) { (name.checkValidity() ? email : name).reportValidity(); return; }
         let from = ''; try { const u = new URL(document.referrer); if (u.origin === location.origin) from = u.pathname; } catch (e) {}
         const payload = {answers: collect(), name: name.value.trim(), email: email.value.trim(), website: (form.elements['website'].value || '').trim(),
                          from, _gotcha: form.elements['_gotcha'].value};
-        const btn = form.querySelector('.as-submit'), done = form.querySelector('.as-done');
-        btn.disabled = true; btn.firstChild.textContent = 'Sending... ';
-        const finish = msg => { done.textContent = msg; done.hidden = false; btn.hidden = true; };
+        const btn = form.querySelector('.as-submit'), done = form.querySelector('.as-done'), msgEl = form.querySelector('.as-send-msg');
+        btn.disabled = true; btn.firstChild.textContent = 'One moment... '; msgEl.hidden = true;
+        const finish = msg => { done.textContent = msg; done.hidden = false; btn.disabled = false; btn.firstChild.textContent = 'Show my results '; go(steps.length + 1, true); };
         let res = null;
         try {
           const r = await fetch('/api/assessment', {method: 'POST', body: JSON.stringify(payload), headers: {'Content-Type': 'application/json', Accept: 'application/json'}});
           res = await r.json().catch(() => null);
-          if (r.status === 429) { btn.disabled = false; btn.firstChild.textContent = 'Email me the PDF '; done.textContent = 'Too many tries. Please wait a minute and try again.'; done.hidden = false; return; }
+          if (r.status === 429) { btn.disabled = false; btn.firstChild.textContent = 'Show my results '; msgEl.textContent = 'Too many tries. Please wait a minute and try again.'; msgEl.hidden = false; return; }
+          if (r.status === 400 && res && (res.error === 'email' || res.error === 'name')) { btn.disabled = false; btn.firstChild.textContent = 'Show my results '; msgEl.textContent = res.error === 'email' ? 'Please check your email address.' : 'Please add your name.'; msgEl.hidden = false; return; }
           if (!r.ok || !res || !res.ok) throw new Error(r.status);
         } catch (e) {
           try { await fallback(payload); finish("I got your answers, but the PDF email didn't go out. I'll send your leak map by hand within a day."); }
-          catch (e2) { btn.disabled = false; btn.firstChild.textContent = 'Email me the PDF '; alert('That did not go through. Please try again, or email rudra@f1rstword.com.'); }
+          catch (e2) { finish("Your results are below, but nothing could be sent just now. For a PDF copy, email rudra@f1rstword.com."); }
           return;
         }
         finish(res.visitor === false ? "I got your answers, but the PDF email to you didn't go out. I'll send it by hand within a day."
-                                     : 'Sent. Check your inbox for the PDF (and your spam folder, just in case).');
+                                     : 'Your PDF copy is on its way. Check your inbox (and spam, just in case).');
       });
       go(0, false);
     })();

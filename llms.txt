@@ -9,7 +9,7 @@
 ## Services
 
 - [Revenue Systems](https://f1rstword.com/revenue-systems): One service with two ways in. Fix: a B2B revenue system that leaks money gets diagnosed and its biggest leak fixed first. Build: a company that has outgrown founder-led sales and spreadsheets gets a revenue system it can grow into, from first touch to renewal. Covers targeting, messaging, follow-up, pipeline, and retention and expansion of existing customers. Starts with a free 30-minute diagnostic; priced after the diagnostic. Proof: 100+ qualified demos for an AI B2B startup (top of funnel), and at the same startup the first real sales and CS pipeline, which recovered 300+ leads that were never logged, for 5 reps and about 50 customers (bottom of funnel).
-- [Revenue leak self-assessment](https://f1rstword.com/self-assessment): A free 21-question self-assessment for B2B teams. It maps answers onto the seven bowtie stages (Awareness, Education, Selection, Commit, Onboarding, Impact, Growth) plus data and reporting, shows each as leaking, patchy, solid or not visible, and suggests a first fix. Results show on the page with no email needed; sending them to Rudra for a written read is optional.
+- [Revenue leak self-assessment](https://f1rstword.com/self-assessment): A free 21-question self-assessment for B2B teams. It maps answers onto the seven bowtie stages (Awareness, Education, Selection, Commit, Onboarding, Impact, Growth) plus data and reporting, shows each as leaking, patchy, solid or not visible, and suggests a first fix. After a short name and email step, results show on the page and a one-page PDF copy is emailed.
 
 ## Case Studies (client work)
 

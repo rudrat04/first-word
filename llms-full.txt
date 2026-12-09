@@ -32,7 +32,7 @@ Firstword is Rudra Trivedi's independent practice. It builds end to end revenue 
 - **What it is**: a free, 21-question check for B2B teams, about 4 minutes. For visitors who are not sure yet and do not want a call first.
 - **Parts**: your business (7 context questions), finding and winning customers (5), after the sale and your data (5), what you want (4).
 - **Output**: a leak map over the seven bowtie stages plus data and reporting, each marked leaking, patchy, solid, not visible ("not sure" answers) or not yet relevant, and up to three stages to start with, each with a first fix and a metric to watch. No invented benchmarks.
-- **Data**: results show on the page without an email. Sending answers to Rudra is an explicit opt-in (name, email, optional website); he replies within a day.
+- **Data**: after the questions, visitors give a name and email (website optional); their leak map then shows on the page and a one-page PDF copy is emailed to them. Rudra receives the answers.
 
 ---
 
