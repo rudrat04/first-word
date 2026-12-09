@@ -4,37 +4,37 @@
   "redirects": [
     {
       "source": "/marketing-strategy",
-      "destination": "/gtm-systems",
+      "destination": "/revenue-systems",
       "type": 301
     },
     {
       "source": "/gtm-consultancy",
-      "destination": "/gtm-systems",
+      "destination": "/revenue-systems",
       "type": 301
     },
     {
       "source": "/gtm-strategy",
-      "destination": "/gtm-systems",
+      "destination": "/revenue-systems",
       "type": 301
     },
     {
       "source": "/product-consultancy",
-      "destination": "/gtm-systems",
+      "destination": "/revenue-systems",
       "type": 301
     },
     {
       "source": "/website-positioning",
-      "destination": "/gtm-systems",
+      "destination": "/revenue-systems",
       "type": 301
     },
     {
       "source": "/linkedin-outbound",
-      "destination": "/gtm-systems",
+      "destination": "/revenue-systems",
       "type": 301
     },
     {
       "source": "/automation",
-      "destination": "/workflow-automation",
+      "destination": "/revenue-systems",
       "type": 301
     },
     {
@@ -44,27 +44,92 @@
     },
     {
       "source": "/gtm-revops",
-      "destination": "/gtm-systems",
+      "destination": "/revenue-systems",
       "type": 301
     },
     {
       "source": "/product-marketing",
-      "destination": "/gtm-systems",
+      "destination": "/revenue-systems",
       "type": 301
     },
     {
       "source": "/industry-automations",
-      "destination": "/workflow-automation",
+      "destination": "/revenue-systems",
       "type": 301
     },
     {
       "source": "/website-creation",
-      "destination": "/gtm-systems",
+      "destination": "/revenue-systems",
       "type": 301
     },
     {
       "source": "/websites",
-      "destination": "/gtm-systems",
+      "destination": "/revenue-systems",
+      "type": 301
+    },
+    {
+      "source": "/what-i-do",
+      "destination": "/revenue-systems",
+      "type": 301
+    },
+    {
+      "source": "/gtm-systems",
+      "destination": "/revenue-systems",
+      "type": 301
+    },
+    {
+      "source": "/gtm-systems/revenue-systems",
+      "destination": "/revenue-systems",
+      "type": 301
+    },
+    {
+      "source": "/gtm-systems/signals",
+      "destination": "/revenue-systems",
+      "type": 301
+    },
+    {
+      "source": "/gtm-systems/outbound",
+      "destination": "/revenue-systems",
+      "type": 301
+    },
+    {
+      "source": "/gtm-systems/evals",
+      "destination": "/revenue-systems",
+      "type": 301
+    },
+    {
+      "source": "/workflow-automation",
+      "destination": "/revenue-systems",
+      "type": 301
+    },
+    {
+      "source": "/pricing",
+      "destination": "/revenue-systems",
+      "type": 301
+    },
+    {
+      "source": "/case-study-mpleai",
+      "destination": "/case-study-ai-startup",
+      "type": 301
+    },
+    {
+      "source": "/f1rstword",
+      "destination": "/projects/f1rstword",
+      "type": 301
+    },
+    {
+      "source": "/case-study-air-waterfall",
+      "destination": "/projects/air-waterfall",
+      "type": 301
+    },
+    {
+      "source": "/case-study-outflank",
+      "destination": "/projects/outflank",
+      "type": 301
+    },
+    {
+      "source": "/case-study-tell",
+      "destination": "/projects/tell",
       "type": 301
     }
   ]

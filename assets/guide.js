@@ -24,8 +24,8 @@
       intro: 'Here is where most business owners go first.',
       items: [
         ['See proof it works', '/case-studies'],
-        ['What can you do for me?', '/what-i-do'],
-        ['What does it cost?', '/what-i-do#pricing'],
+        ['What can you do for me?', '/revenue-systems'],
+        ['How do we start?', '/revenue-systems#how'],
         ['Who is behind this?', '/about#story'],
         ['Book a free diagnostic', '#contact']
       ]
@@ -37,7 +37,7 @@
       intro: 'Here is where most recruiters go first.',
       items: [
         ['See my experience', '/about#experience'],
-        ["What I've built", '/case-studies'],
+        ["What I've built", '/projects'],
         ['Get my resume', '/assets/Rudra-Trivedi-Resume.pdf', true],
         ['Read my writing', '/blog'],
         ['Get in touch', '#contact']

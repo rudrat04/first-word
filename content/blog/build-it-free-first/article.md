@@ -7,7 +7,7 @@ date: 2026-11-08
 updated: 2026-11-10
 tags: GTM, Lead enrichment, Outbound, Apollo
 project: Air Waterfall
-project_url: /case-study-air-waterfall
+project_url: /projects/air-waterfall
 ---
 
 # Build it free first: the cheapest way to find out what Apollo is worth

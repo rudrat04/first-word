@@ -10,7 +10,7 @@ Images are served from assets/blog/<slug>/<name>.webp. Convert new ones with:
 and make a 1200x630 og.jpg from the hero (sips, see README in CLAUDE.md).
 
 The page shell (fonts, CSS, nav, footer, contact modal, scripts) is copied from
-case-study-air-waterfall.html, so site-wide edits to that page flow into the blog
+projects/air-waterfall.html, so site-wide edits to that page flow into the blog
 on the next build. Run:  python3 scripts/build_blog.py
 """
 import datetime as dt
@@ -25,7 +25,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://f1rstword.com'
 LINKEDIN = 'https://www.linkedin.com/in/rudra-trivedi-t04/'
-TEMPLATE = os.path.join(ROOT, 'case-study-air-waterfall.html')
+TEMPLATE = os.path.join(ROOT, 'projects', 'air-waterfall.html')
 WPM = 220
 
 LI_SVG = ('<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h14zM8.34 18v-8.4H5.67V18h2.67zM7 8.4a1.55 1.55 0 100-3.1 1.55 1.55 0 000 3.1zM18.34 18v-4.6c0-2.46-1.31-3.61-3.06-3.61-1.41 0-2.04.78-2.39 1.32v-1.13H10.2c.04.75 0 8.02 0 8.02h2.69v-4.48c0-.24.02-.48.09-.65.2-.48.63-.98 1.37-.98.97 0 1.36.74 1.36 1.82V18h2.63z"/></svg>')
@@ -440,7 +440,6 @@ def build_post(p, shell):
       Book a free diagnostic
       {ARROW}
     </button>
-    <a class="calc-btn final-calc reveal delay-2" href="/pricing#calculator">Estimate cost &amp; ROI →</a>
   </section>
 
 ''' + foot
@@ -518,7 +517,6 @@ def build_index(posts, shell):
       Book a free diagnostic
       {ARROW}
     </button>
-    <a class="calc-btn final-calc reveal delay-2" href="/pricing#calculator">Estimate cost &amp; ROI →</a>
   </section>
 
 ''' + foot

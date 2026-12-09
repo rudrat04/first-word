@@ -1,6 +1,6 @@
-# Firstword: GTM Systems and Workflow Automation
+# Firstword: End to end revenue systems for B2B
 
-> Firstword is the freelance practice of Rudra Trivedi, a GTM and revenue systems builder in Mumbai. It builds smarter B2B growth systems (GTM Systems and Workflow Automation) for B2B businesses in any sector and for SMEs, in India and worldwide. Every engagement starts with a free 30-minute diagnostic. Prices are published in INR and USD.
+> Firstword is the freelance practice of Rudra Trivedi, a GTM and revenue systems builder in Mumbai. It builds end to end revenue systems for B2B companies in any sector, in India and worldwide: RevOps and GTM engineering in one, from targeting and outbound to lead routing, follow-ups, CRM and pipeline reporting. Every engagement starts with a free 30-minute diagnostic.
 
 ## About Rudra Trivedi
 
@@ -8,24 +8,22 @@
 
 ## Services
 
-- [GTM Systems](https://f1rstword.com/gtm-systems): More meetings, less guesswork: a revenue system that gets sharper every week. Four parts: designing revenue systems (positioning, ICP, pipeline stages, CRM, routing), market and signals (ICP lists, verified emails, intent signal tracking and scoring), automated outbound (email and LinkedIn sequences, signal-based first lines, AI reply briefs), and evals (weekly reply and meeting review, A/B tests, lead-scoring re-tuning, AI output evals). Behind 100+ qualified demos for mple.ai in 3 months. Entry offer: Positioning + GTM Audit, fixed scope, ₹20,000 / $500. Each part can be bought alone; the whole system from ₹1,00,000 / $2,500.
-  - [Part 1: Revenue Systems](https://f1rstword.com/gtm-systems/revenue-systems): Revenue Systems is the design layer of your go to market: the ICP, the message, the pipeline and the CRM. Every other part is built on it. Audit, ICP and messaging, pipeline stages, CRM and routing. Typically 3 to 4 weeks. Or start with the audit alone.
-  - [Part 2: Market & Signals](https://f1rstword.com/gtm-systems/signals): Market & Signals maps every account that fits your ICP, then watches for the moments they're most likely to buy, and tells you who to reach first and why. ICP account lists, verified emails, signal tracking, scoring and alerts. Typically 2 to 3 weeks.
-  - [Part 3: Automated Outbound](https://f1rstword.com/gtm-systems/outbound): Automated Outbound turns your ranked accounts into email and LinkedIn sequences, opens each one with the account's real signal, and hands every reply to your team with a brief. Sending setup and warm-up, email and LinkedIn sequences, reply briefs and CRM logging. Typically 3 to 4 weeks to the first campaign.
-  - [Part 4: Evals](https://f1rstword.com/gtm-systems/evals): Evals reads every reply, meeting and lost deal, works out what's working, and changes the system. It's the part that keeps the other three sharp. Weekly review, A/B tests, scoring re-tunes, AI output evals and a weekly note. Monthly retainer.
-- [Workflow Automation](https://f1rstword.com/workflow-automation): Your repeat work, running without you. Lead capture, follow-ups, reporting and admin workflows on tools the client already uses, with industry examples for real estate, legal and CA firms, and D2C. From ₹20,000 / $500 per workflow.
-- [Services and pricing](https://f1rstword.com/what-i-do): Overview of the two services, who they are for, the free diagnostic call, and pricing in INR and USD.
-- [Pricing and ROI calculator](https://f1rstword.com/pricing): Published starting prices (free diagnostic; Positioning + GTM Audit ₹20,000 / $500 fixed; the whole GTM system from ₹1,00,000 / $2,500; Evals retainer scoped to volume) and an interactive calculator that estimates build cost from scope and works out payback and 12-month return from the visitor's own numbers. Estimates are not quotes.
+- [Revenue Systems](https://f1rstword.com/revenue-systems): One service with two ways in. Fix: a B2B revenue system that leaks money gets diagnosed and its biggest leak fixed first. Build: a company that has outgrown founder-led sales and spreadsheets gets a revenue system it can grow into, from first touch to renewal. Covers targeting, messaging, follow-up, pipeline, and retention and expansion of existing customers. Starts with a free 30-minute diagnostic; priced after the diagnostic. Proof: 100+ qualified demos for an AI B2B startup (top of funnel), and at the same startup the first real sales and CS pipeline, which recovered 300+ leads that were never logged, for 5 reps and about 50 customers (bottom of funnel).
 
-## Proof & Case Studies
+## Case Studies (client work)
 
-- [Case Studies Overview](https://f1rstword.com/case-studies): Real outcomes for early-stage B2B SaaS companies and growing teams.
-- [mple.ai Case Study](https://f1rstword.com/case-study-mpleai): How Firstword helped mple.ai validate positioning, automate AI reply intelligence, and book 100+ qualified enterprise demos.
+- [Case Studies Overview](https://f1rstword.com/case-studies): Real client work for B2B companies.
+- [AI B2B Startup Case Study](https://f1rstword.com/case-study-ai-startup): How Firstword helped an AI B2B startup validate positioning, automate AI reply intelligence, and book 100+ qualified enterprise demos.
+- [Sales Pipeline Rebuild](https://f1rstword.com/case-study-sales-pipeline): At an AI B2B startup in year two with no CRM, Rudra Trivedi turned a shared sales sheet into the first real pipeline: found 300+ leads that were never logged, added source mapping, daily data-quality fixes, an activity log, lead routing, routing to customer success after onboarding, and activation and renewal tracking, for 5 reps and about 50 customers.
 - [AI Reply Brief System](https://f1rstword.com/case-study-ai-reply-brief): Automated system that emails the sales team a full AI research brief with every LinkedIn reply, saving about 30 minutes of research per lead.
-- [f1rstword: Account Copilot for B2B Sales](https://f1rstword.com/f1rstword): Product built by Rudra Trivedi that finds target accounts, watches buying signals, scores inbound leads in about 10 seconds and syncs HubSpot.
-- [Air Waterfall](https://f1rstword.com/case-study-air-waterfall): Tool built by Rudra Trivedi that finds the people at a company, then finds and verifies their work email through a 7-stage free first waterfall (domain check, company website, pattern guess, mailbox check, then the email finders Hunter, Prospeo and Tomba, which bill only on a find). Every result shows a confidence verdict, evidence and cost per step.
-- [Tell: Lead Intelligence](https://f1rstword.com/case-study-tell): Self-hosted signal engine built by Rudra Trivedi. It finds companies that need what you sell right now from public signals (posts asking for help, job boards, website changes), checks every claim against a verbatim quote, scores signals with half-lives into a 0 to 100 priority, finds the person to contact, drafts an opening email from the evidence only (a draft that fails the checks stays empty), and sends a daily digest plus a Google Sheet. Runs every 30 minutes, daily at 07:30 IST and weekly, on free tiers with a capped AI spend. Public repo, no outcome numbers published yet.
-- [Outflank](https://f1rstword.com/case-study-outflank): Open source, self-hosted competitor intelligence agent built by Rudra Trivedi. Watches competitors' public pages from a private GitHub repo, explains material changes with Claude, and keeps a battlecard per competitor current.
+
+## Projects (built by Rudra Trivedi)
+
+- [Projects Overview](https://f1rstword.com/projects): GTM and revenue tools Rudra Trivedi built himself, each with a live app or code.
+- [f1rstword: Account Copilot for B2B Sales](https://f1rstword.com/projects/f1rstword): Product built by Rudra Trivedi that finds target accounts, watches buying signals, scores inbound leads in about 10 seconds and syncs HubSpot.
+- [Air Waterfall](https://f1rstword.com/projects/air-waterfall): Tool built by Rudra Trivedi that finds the people at a company, then finds and verifies their work email through a 7-stage free first waterfall (domain check, company website, pattern guess, mailbox check, then the email finders Hunter, Prospeo and Tomba, which bill only on a find). Every result shows a confidence verdict, evidence and cost per step.
+- [Tell: Lead Intelligence](https://f1rstword.com/projects/tell): Self-hosted signal engine built by Rudra Trivedi. It finds companies that need what you sell right now from public signals (posts asking for help, job boards, website changes), checks every claim against a verbatim quote, scores signals with half-lives into a 0 to 100 priority, finds the person to contact, drafts an opening email from the evidence only (a draft that fails the checks stays empty), and sends a daily digest plus a Google Sheet. Runs every 30 minutes, daily at 07:30 IST and weekly, on free tiers with a capped AI spend. Public repo, no outcome numbers published yet.
+- [Outflank](https://f1rstword.com/projects/outflank): Open source, self-hosted competitor intelligence agent built by Rudra Trivedi. Watches competitors' public pages from a private GitHub repo, explains material changes with Claude, and keeps a battlecard per competitor current.
 
 <!-- blog:start -->
 ## Blog
