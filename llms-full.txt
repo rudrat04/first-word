@@ -24,7 +24,7 @@ Firstword is Rudra Trivedi's independent practice. It builds end to end revenue 
 - **Process**: free 30-minute diagnostic, then fix or build, then hand over and keep improving.
 - **For**: any business that sells to businesses, in any sector. Founders and sales or marketing heads.
 - **Pricing**: quoted after the free diagnostic, based on what needs building.
-- **Key proof**: an AI B2B startup, 100+ qualified demos in a 3-month campaign, 36.5% LinkedIn acceptance rate, 31.6% reply rate, 20% reply-to-meeting conversion; AI reply brief saving about 30 minutes of research per lead.
+- **Key proof**: an AI B2B startup, 100+ qualified demos in four months from 4,181+ LinkedIn outreaches, 36.5% LinkedIn acceptance rate, 31.6% reply rate, 20% reply-to-meeting conversion; AI reply brief saving about 30 minutes of research per lead.
 - **Bottom-of-funnel proof**: at an AI B2B startup (year two, no CRM), rebuilt the shared sales sheet into the first real pipeline: 300+ leads found that were never logged, every lead mapped to its source, daily automatic data fixes, an activity log, lead routing, acquisition and retention metrics, and customer routing to CS after onboarding with activation and renewal tracking, for 5 sales reps and about 50 customers. Result: faster follow-ups, cleaner sales-to-CS handoffs and quicker renewal activation.
 
 
@@ -49,9 +49,9 @@ Case studies (`/case-studies`) are client work. Projects (`/projects`) are tools
 
 ### AI B2B Startup Case Study (`/case-study-ai-startup`)
 - **Client**: an AI B2B startup (Enterprise AI adoption & enablement platform for insurance and underwriting field teams).
-- **Challenge**: Stalled outbound, long sales rep prep times (20+ minutes per prospect researching annual reports and news), and positioning ambiguity.
-- **Solution**: Firstword implemented an ICP messaging overhaul, ran founder-led LinkedIn outbound, and built an automated AI Reply Intelligence engine that delivered an in-depth AI Brief to sales reps in under 60 seconds upon every reply.
-- **Result**: 100+ enterprise demos booked, 20% reply-to-meeting conversion rate, and zero prep time per call.
+- **Challenge**: Stalled outbound, long sales rep prep times (about 30 minutes of research per lead), and positioning ambiguity.
+- **Solution**: Firstword implemented an ICP messaging overhaul, built and ran LinkedIn outbound, and built an automated AI Reply Intelligence engine that delivered an in-depth AI Brief to sales reps in under 60 seconds upon every reply.
+- **Result**: 100+ demos booked in four months from 4,181+ LinkedIn outreaches (36.5% connection acceptance, 31.6% reply rate, 20% reply-to-meeting conversion), and about 30 minutes of research saved per lead.
 
 ### Tell: Lead Intelligence (`/projects/tell`)
 - **What it does**: A self-hosted signal engine. It listens for public signals (posts asking for help, job boards with new, long-open, reposted or filled roles, and changes on watched sites such as calls to action, pricing and GTM tools), extracts the need with a verbatim-quote check and a skeptical verifier, links it to a company, scores each signal with its own likelihood ratio and half-life into a 0 to 100 priority, finds the person to contact, and drafts an opening email from the evidence only. Code checks every draft (citations, verbatim quotes, no invented numbers, banned phrases); a draft that still fails stays empty, never a template. Results go out as a daily digest and a Google Sheet whose labels feed back into ranking.

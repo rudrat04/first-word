@@ -14,7 +14,7 @@
 ## Case Studies (client work)
 
 - [Case Studies Overview](https://f1rstword.com/case-studies): Real client work for B2B companies.
-- [AI B2B Startup Case Study](https://f1rstword.com/case-study-ai-startup): How Firstword helped an AI B2B startup validate positioning, automate AI reply intelligence, and book 100+ qualified enterprise demos.
+- [AI B2B Startup Case Study](https://f1rstword.com/case-study-ai-startup): How Firstword helped an AI B2B startup validate positioning, automate AI reply intelligence, and book 100+ qualified demos in four months.
 - [Sales Pipeline Rebuild](https://f1rstword.com/case-study-sales-pipeline): At an AI B2B startup in year two with no CRM, Rudra Trivedi turned a shared sales sheet into the first real pipeline: found 300+ leads that were never logged, added source mapping, daily data-quality fixes, an activity log, lead routing, routing to customer success after onboarding, and activation and renewal tracking, for 5 reps and about 50 customers.
 - [AI Reply Brief System](https://f1rstword.com/case-study-ai-reply-brief): Automated system that emails the sales team a full AI research brief with every LinkedIn reply, saving about 30 minutes of research per lead.
 

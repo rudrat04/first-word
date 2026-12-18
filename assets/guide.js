@@ -38,7 +38,7 @@
       items: [
         ['See my experience', '/about#experience'],
         ["What I've built", '/projects'],
-        ['Get my resume', '/assets/Rudra-Trivedi-Resume.pdf', true],
+        ['Get my resume', '/assets/Rudra-Trivedi-Resume.pdf?v=2', true],
         ['Read my writing', '/blog'],
         ['Get in touch', '#contact']
       ]
